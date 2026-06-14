@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="Galley">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231d2d44'/%3E%3Crect x='9' y='9' width='82' height='82' rx='12' fill='none' stroke='%23b5642e' stroke-width='3'/%3E%3Ctext x='50' y='65' font-family='Georgia,serif' font-size='40' fill='%23f7f3e9' text-anchor='middle'%3EEG%3C/text%3E%3C/svg%3E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231d2d44'/%3E%3Crect x='9' y='9' width='82' height='82' rx='12' fill='none' stroke='%23b5642e' stroke-width='3'/%3E%3Ctext x='50' y='65' font-family='Georgia,serif' font-size='40' fill='%23f7f3e9' text-anchor='middle'%3EEG%3C/text%3E%3C/svg%3E">
-<title>Estate Galley — Provisioning Planner</title>
+<title>Estate Galley â€” Provisioning Planner</title>
 <style>
   :root{--navy:#1d2d44;--parchment:#f7f3e9;--paper:#fffdf7;--ink:#2b2b2b;--copper:#b5642e;--rule:#ddd3ba;--muted:#6b6451;--green:#4a7a3d;}
   *{box-sizing:border-box}
@@ -93,6 +93,7 @@
   header.manifest,.controls,section.cat,.out{box-shadow:0 1px 4px rgba(29,45,68,.07)}
   .meal{transition:background .15s}
   .meal.on{background:#fbf7ec;box-shadow:inset 3px 0 0 var(--cat,var(--navy))}
+  .macro .c.over{color:#a8454c;font-weight:700}
   .rmeta a{text-decoration:none;background:#f3eede;border:1px solid var(--rule);border-radius:999px;padding:1px 8px}
   @media(max-width:520px){
     .wrap{padding:12px}
@@ -123,20 +124,19 @@
 <body>
 <div class="wrap">
   <header class="manifest">
-    <div class="crest">The Estate — Galley Provisioning</div>
+    <div class="crest">The Estate â€” Galley Provisioning</div>
     <h1>Provisioning Planner <span class="badge">BUILD 6</span></h1>
     <p class="sub">Pick dishes, set a calorie target, and the planner scales the recipes &amp; shopping accordingly. Every recipe is cooked as <strong>2 portions</strong>; the &times; control orders more batches.</p>
   </header>
   <div class="controls no-print">
-    <label>Target <input type="number" id="target" min="100" max="1200" step="25" value="500"> kcal/portion</label>
-    <label><input type="checkbox" id="targetOn" checked> scale meals to target</label>
+    <label>Cap portions at <input type="number" id="cap" min="200" max="1200" step="25" value="600"> kcal</label>
     <span class="sep"></span>
     <label>Suggest <input type="number" id="days" min="1" max="14" value="3"> days</label>
     <button class="ghost" id="suggest">Suggest a plan</button>
     <button class="ghost" id="clear">Clear all</button>
     <button class="copper" id="generate">Generate shopping list &darr;</button>
   </div>
-  <div class="hint no-print">Calorie scaling applies to breakfasts, lunches &amp; dinners. Snacks, sauces &amp; puddings show their true recipe values. Carb figures are tagged <em>net</em> or <em>total</em> as published by each source.</div>
+  <div class="hint no-print">Portions are capped at 600 kcal â€” heavier recipes scale down, lighter ones stay as published. Aim: 25g carbs or under per portion (dishes over that are flagged in red). Carb figures are tagged <em>net</em> or <em>total</em> as published.</div>
   <div class="legend no-print" id="legend"></div>
   <div class="tally no-print" id="tally"></div>
   <div id="menu"></div>
@@ -147,7 +147,7 @@
     </div>
     <div class="out-body" id="outBody"></div>
   </div>
-  <footer>Test your meter a couple of hours after any new dish the first time. No stevia — erythritol, monk-fruit blend, or allulose only. Nutrition is taken from each recipe's published figures (credited per dish); target-scaled values are proportional to those sources.</footer>
+  <footer>Test your meter a couple of hours after any new dish the first time. No stevia â€” erythritol, monk-fruit blend, or allulose only. Nutrition is taken from each recipe's published figures (credited per dish); target-scaled values are proportional to those sources.</footer>
 </div>
 <script>
 const CATS={breakfast:{label:"Breakfast",color:"#C9962E"},lunch:{label:"Lunch",color:"#6E8B3D"},dinner:{label:"Dinner",color:"#2E5A7A"},snack:{label:"Snack",color:"#B5642E"},sauce:{label:"Sauce",color:"#6E4A77"},dessert:{label:"Pudding",color:"#A8454C"}};
@@ -159,7 +159,7 @@ const COUNT_UNITS=["","whole","large","medium","small","clove","head","stick","s
 
 // Each dish: nutrition is PER PORTION (= source per-serving). ing quantities are for `serves` servings.
 const MEALS=[
- {id:"b1",cat:"breakfast",name:"Shakshuka with crumbled feta — spiced tomato & pepper baked eggs",chef:"Yumna Jawad",source:"Feel Good Foodie",url:"https://feelgoodfoodie.net/recipe/shakshuka-with-feta/",serves:5,kcal:163,protein:9,carbs:9,carbType:"total",prep:10,cook:42,
+ {id:"b1",cat:"breakfast",name:"Shakshuka with crumbled feta â€” spiced tomato & pepper baked eggs",chef:"Yumna Jawad",source:"Feel Good Foodie",url:"https://feelgoodfoodie.net/recipe/shakshuka-with-feta/",serves:5,kcal:163,protein:9,carbs:9,carbType:"total",prep:10,cook:42,
   ing:[{item:"Olive oil",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Onion",qty:1,unit:"",aisle:"Produce"},{item:"Red pepper",qty:1,unit:"",aisle:"Produce"},{item:"Garlic",qty:2,unit:"clove",aisle:"Produce"},{item:"Canned tomatoes",qty:2,unit:"can",aisle:"Pantry & Dry"},{item:"Ground cumin",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Paprika",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Ground coriander",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Eggs",qty:5,unit:"",aisle:"Dairy & Chilled"},{item:"Feta",qty:120,unit:"g",aisle:"Dairy & Chilled"},{item:"Fresh coriander",qty:null,unit:"",aisle:"Produce"}],
   method:["Heat the oven to 190C. Soften the sliced onion and pepper in olive oil over medium heat for about 15 minutes until starting to caramelise, then add garlic for a minute more.","Add the tomatoes, cumin, paprika and ground coriander; season and simmer 10-15 minutes until thick.","Stir in the feta, then make shallow nests in the sauce.","Crack an egg into each nest, season, and bake 8-12 minutes until the whites are just set.","Scatter with fresh coriander and serve from the pan."],
   swaps:["Dairy-free: omit feta and add a little extra salt.","Lower-carb: halve the tomatoes and add sliced courgette.","Extra protein: stir in a drained tin of chickpeas before baking."]},
@@ -167,43 +167,43 @@ const MEALS=[
   ing:[{item:"Butter",qty:1,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Eggs",qty:4,unit:"",aisle:"Dairy & Chilled"},{item:"Milk",qty:2,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Smoked salmon",qty:60,unit:"g",aisle:"Meat & Seafood"},{item:"Chives",qty:null,unit:"",aisle:"Produce"}],
   method:["Melt butter in a non-stick pan over medium heat.","Whisk eggs with milk; season with pepper (go easy on salt).","Cook slowly, stirring every 15 seconds, until soft curds form but eggs aren't set.","Fold in the smoked salmon and cook until just set but still glossy.","Off the heat, scatter with chives and serve."],
   swaps:["Dairy-free: use olive oil and oat cream.","Budget: swap salmon for hot-smoked trout or tinned wild salmon.","Higher-protein: add an extra egg and more salmon."]},
- {id:"b3",cat:"breakfast",name:"Vanilla protein overnight oats with chia & Greek yogurt",chef:"Nicole Addison, RD",source:"Nourished by Nic",url:"https://nourishedbynic.com/high-protein-overnight-oats/",serves:1,kcal:402,protein:25,carbs:49,carbType:"total",prep:5,cook:0,
-  ing:[{item:"Rolled oats",qty:50,unit:"g",aisle:"Pantry & Dry"},{item:"Chia seeds",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Vanilla protein powder",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Cinnamon",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Greek yogurt",qty:3,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Milk",qty:120,unit:"ml",aisle:"Dairy & Chilled"},{item:"Honey",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Vanilla extract",qty:null,unit:"",aisle:"Pantry & Dry"}],
-  method:["Stir the oats, chia, protein powder and cinnamon together in a jar.","Add the yogurt, milk, honey and vanilla; stir well.","Cover and chill at least 3 hours or overnight.","Loosen with a splash of milk, top with fruit and eat cold."],
-  swaps:["Dairy-free: use coconut yogurt and oat milk.","Lower-carb: cut oats to 30g and add an extra tbsp chia.","Sugar-free: omit honey, sweeten with monk-fruit."]},
+ {id:"b3",cat:"breakfast",name:"Vanilla chia pudding with berries",chef:"Minimalist Baker",source:"Minimalist Baker",url:"https://minimalistbaker.com/how-to-make-chia-pudding/",serves:4,kcal:164,protein:3.3,carbs:5.5,carbType:"net",prep:5,cook:0,
+  ing:[{item:"Unsweetened almond milk",qty:1.5,unit:"cup",aisle:"Dairy & Chilled"},{item:"Chia seeds",qty:0.5,unit:"cup",aisle:"Pantry & Dry"},{item:"Erythritol/monk-fruit syrup",qty:1.5,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Vanilla extract",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Mixed berries",qty:null,unit:"",aisle:"Produce"}],
+  method:["Whisk the almond milk, chia seeds, sweetener and vanilla together in a bowl until well combined.","Cover and chill overnight (at least 6 hours) until thick and creamy.","If too thin, stir in a little more chia and chill another hour.","Spoon into bowls and top with fresh berries; keeps up to 5 days."],
+  swaps:["Use monk-fruit or erythritol syrup (not stevia) to keep net carbs ~2.5g.","Full-fat coconut milk for a richer pudding; almond milk for the lightest.","Stir in a tbsp of Greek yogurt or a scoop of vanilla protein per serving to lift the protein."]},
  {id:"b4",cat:"breakfast",name:"Mini spinach, bacon & Gruyere frittata muffins",chef:"Lisa",source:"Lisa's Dinnertime Dish",url:"https://lisasdinnertimedish.com/mini-bacon-gruyere-spinach-frittatas/",serves:6,kcal:198,protein:15,carbs:2,carbType:"total",prep:15,cook:18,
   ing:[{item:"Eggs",qty:6,unit:"",aisle:"Dairy & Chilled"},{item:"Milk",qty:80,unit:"ml",aisle:"Dairy & Chilled"},{item:"Bacon",qty:4,unit:"rasher",aisle:"Meat & Seafood"},{item:"Spinach",qty:90,unit:"g",aisle:"Produce"},{item:"Garlic",qty:1,unit:"clove",aisle:"Produce"},{item:"Gruyere",qty:85,unit:"g",aisle:"Dairy & Chilled"}],
   method:["Heat oven to 175C. Whisk eggs, milk, salt and pepper.","Crisp the diced bacon, remove, then wilt the spinach and garlic in the fat.","Grease a 12-cup muffin tin; divide bacon, spinach and Gruyere between the cups.","Pour in the egg mix to two-thirds full and bake 15-18 minutes until set."],
-  swaps:["Lower-fat: use smoked turkey rashers and a mature cheddar.","Vegetarian: omit bacon, add sun-dried tomatoes.","Already gluten-free — check your bacon."]},
- {id:"b5",cat:"breakfast",name:"Greek yogurt bowl with toasted almonds, strawberries & honey",chef:"Gitta Grether-Sweeney",source:"Gitta's Kitchen",url:"https://www.gittaskitchen.com/berry-and-greek-yogurt-parfait/",serves:1,kcal:235,protein:14.4,carbs:26.6,carbType:"total",prep:10,cook:10,
-  ing:[{item:"Greek yogurt",qty:120,unit:"ml",aisle:"Dairy & Chilled"},{item:"Strawberries",qty:4,unit:"",aisle:"Produce"},{item:"Blueberries",qty:75,unit:"g",aisle:"Produce"},{item:"Flaked almonds",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Honey",qty:1,unit:"tsp",aisle:"Pantry & Dry"}],
-  method:["Toast the almonds in a dry pan until golden; cool.","Quarter the strawberries and rinse the blueberries.","Layer the fruit in a bowl and spoon over the yogurt.","Scatter with almonds and finish with a drizzle of honey."],
-  swaps:["Lower-carb: swap blueberries for extra strawberries and use monk-fruit instead of honey.","Dairy-free: use thick coconut yogurt.","Higher-protein: stir whey into the yogurt."]},
- {id:"b6",cat:"breakfast",name:"Sourdough toast with cottage cheese & sliced tomatoes",chef:"Ashley Petrie, RDN",source:"Everyday Homemade",url:"https://enwnutrition.com/sourdough-cottage-cheese-toast/",serves:1,kcal:275,protein:21.5,carbs:41.5,carbType:"total",prep:5,cook:0,
-  ing:[{item:"Sourdough",qty:1,unit:"slice",aisle:"Bakery"},{item:"Cottage cheese",qty:110,unit:"g",aisle:"Dairy & Chilled"},{item:"Tomatoes",qty:2,unit:"",aisle:"Produce"},{item:"Sea salt",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Basil",qty:null,unit:"",aisle:"Produce"}],
-  method:["Toast the sourdough and cool for 2 minutes.","Spread over the cottage cheese.","Top with sliced tomatoes, season with salt and pepper.","Scatter with basil and eat while crisp."],
-  swaps:["Lower-carb: swap sourdough for seeded rye crispbread or cloud bread.","Lactose-free: use lactose-free cottage cheese.","Flavour: add a smear of Dijon and a few capers."]},
+  swaps:["Lower-fat: use smoked turkey rashers and a mature cheddar.","Vegetarian: omit bacon, add sun-dried tomatoes.","Already gluten-free â€” check your bacon."]},
+ {id:"b5",cat:"breakfast",name:"Greek yogurt bowl with toasted almonds & strawberries",chef:"Gitta Grether-Sweeney",source:"Gitta's Kitchen (adapted, lower-carb)",url:"https://www.gittaskitchen.com/berry-and-greek-yogurt-parfait/",serves:1,kcal:142,protein:14,carbs:11,carbType:"total",prep:5,cook:5,
+  ing:[{item:"Greek yogurt",qty:120,unit:"ml",aisle:"Dairy & Chilled"},{item:"Strawberries",qty:5,unit:"",aisle:"Produce"},{item:"Flaked almonds",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Cinnamon",qty:null,unit:"",aisle:"Pantry & Dry"}],
+  method:["Toast the almonds in a dry pan until golden; cool.","Halve or quarter the strawberries.","Spoon the yogurt into a bowl and top with the strawberries.","Scatter with almonds and a dusting of cinnamon."],
+  swaps:["Sweeten with a little monk-fruit or erythritol if needed (not stevia).","Dairy-free: use thick coconut yogurt.","Higher-protein: stir in a scoop of vanilla protein or extra yogurt."]},
+ {id:"b6",cat:"breakfast",name:"Low-carb toast with cottage cheese & sliced tomatoes",chef:"Ashley Petrie, RDN",source:"Everyday Homemade (adapted, low-carb bread)",url:"https://enwnutrition.com/sourdough-cottage-cheese-toast/",serves:1,kcal:271,protein:26.3,carbs:15,carbType:"total",prep:5,cook:0,
+  ing:[{item:"Low-carb bread",qty:2,unit:"slice",aisle:"Bakery"},{item:"Cottage cheese",qty:110,unit:"g",aisle:"Dairy & Chilled"},{item:"Tomatoes",qty:2,unit:"",aisle:"Produce"},{item:"Sea salt",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Basil",qty:null,unit:"",aisle:"Produce"}],
+  method:["Toast the low-carb bread and cool for a minute.","Spread over the cottage cheese.","Top with sliced tomatoes and season with salt and pepper.","Scatter with basil and eat while crisp."],
+  swaps:["Lactose-free: use lactose-free cottage cheese.","Add a smear of Dijon and a few capers for a sharper hit.","Top with chilli flakes or everything-bagel seasoning."]},
 
- {id:"l1",cat:"lunch",name:"Tuna fishcake Nicoise with egg, green beans, olives & tomatoes",chef:"BBC Good Food",source:"BBC Good Food ME",url:"https://www.bbcgoodfoodme.com/recipes/tuna-fish-cake-nicoise-salad/",serves:4,kcal:395,protein:24,carbs:30,carbType:"total",prep:15,cook:25,
-  ing:[{item:"Potatoes",qty:300,unit:"g",aisle:"Produce"},{item:"Eggs",qty:4,unit:"",aisle:"Dairy & Chilled"},{item:"Green beans",qty:200,unit:"g",aisle:"Produce"},{item:"Canned tuna",qty:225,unit:"g",aisle:"Pantry & Dry"},{item:"Plain flour",qty:50,unit:"g",aisle:"Pantry & Dry"},{item:"Cos lettuce",qty:2,unit:"",aisle:"Produce"},{item:"Black olives",qty:140,unit:"g",aisle:"Pantry & Dry"},{item:"Tomatoes",qty:4,unit:"",aisle:"Produce"},{item:"Wine vinegar",qty:3,unit:"tbsp",aisle:"Pantry & Dry"}],
-  method:["Boil potatoes until tender, adding eggs for the last 7 minutes and beans for the last 3-4. Cool eggs and beans.","Mash potatoes, season, mix with flaked tuna and shape into 4 patties; dust with flour.","Grill the fishcakes 6-7 minutes a side until golden.","Toss lettuce, beans, olives and quartered tomatoes with olive oil and the vinegar.","Serve each fishcake with dressed salad and quartered boiled egg."],
-  swaps:["Use tinned salmon for an omega-3 boost.","Skip the flour and bake the cakes for gluten-free.","Use cauliflower mash in the cakes to cut carbs."]},
- {id:"l2",cat:"lunch",name:"Hoisin chicken & brown rice power bowl with avocado & edamame",chef:"BBC Good Food",source:"BBC Good Food ME",url:"https://www.bbcgoodfoodme.com/recipes/chicken-veg-bowl/",serves:4,kcal:460,protein:27,carbs:54,carbType:"total",prep:15,cook:15,
-  ing:[{item:"Brown basmati rice",qty:250,unit:"g",aisle:"Pantry & Dry"},{item:"Rapeseed oil",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Garlic",qty:1,unit:"clove",aisle:"Produce"},{item:"Chicken breast",qty:2,unit:"",aisle:"Meat & Seafood"},{item:"Hoisin sauce",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Edamame",qty:100,unit:"g",aisle:"Other"},{item:"Sweetcorn",qty:100,unit:"g",aisle:"Other"},{item:"Carrots",qty:100,unit:"g",aisle:"Produce"},{item:"Red pepper",qty:100,unit:"g",aisle:"Produce"},{item:"Avocado",qty:1,unit:"",aisle:"Produce"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"}],
-  method:["Cook the rice and keep warm.","Fry the garlic in oil for 2 minutes, add sliced chicken and stir-fry until cooked, then stir in hoisin for 2 minutes.","Simmer edamame and sweetcorn for 2 minutes; drain.","Divide rice between bowls, lay chicken down the centre.","Arrange carrot, pepper, edamame, sweetcorn and avocado alongside; serve with lemon."],
-  swaps:["Use cauliflower rice to drop carbs under 20g.","Swap hoisin for tamari, honey and sesame oil (gluten-free).","Use tofu for a vegan bowl."]},
+ {id:"l1",cat:"lunch",name:"Seared tuna Nicoise salad",chef:"Cathy Roma",source:"What Should I Make For...",url:"https://whatshouldimakefor.com/seared-tuna-nicoise-salad/",serves:6,kcal:511,protein:45,carbs:22,carbType:"total",prep:26,cook:4,
+  ing:[{item:"Tuna steaks",qty:900,unit:"g",aisle:"Meat & Seafood"},{item:"Baby potatoes",qty:450,unit:"g",aisle:"Produce"},{item:"Lettuce",qty:1,unit:"head",aisle:"Produce"},{item:"Green beans",qty:225,unit:"g",aisle:"Produce"},{item:"Cucumber",qty:1,unit:"",aisle:"Produce"},{item:"Cherry tomatoes",qty:1,unit:"pint",aisle:"Produce"},{item:"Black olives",qty:0.5,unit:"cup",aisle:"Pantry & Dry"},{item:"Anchovies",qty:1,unit:"tin",aisle:"Pantry & Dry"},{item:"Eggs",qty:3,unit:"",aisle:"Dairy & Chilled"},{item:"Dijon mustard",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Sherry vinegar",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Olive oil",qty:5,unit:"tbsp",aisle:"Pantry & Dry"}],
+  method:["Whisk the Dijon, sherry vinegar, a little garlic powder, salt and pepper, then whisk in the olive oil to a smooth dressing.","Boil the halved baby potatoes until tender; drain and toss with a little dressing.","Blanch the green beans until crisp-tender; cool.","Rub the tuna with oil and seasoning and sear 2 minutes a side, keeping the centre rare; slice thinly.","Lay lettuce over a platter and arrange the potatoes, beans, cucumber, tomatoes, olives, anchovies, eggs and tuna in clusters.","Drizzle with the remaining dressing and serve."],
+  swaps:["Omit the potatoes (use cucumber or artichoke hearts) to drop to ~14g carbs.","Use well-drained tinned tuna in olive oil for a budget, no-cook version.","Skip the anchovies for a milder salad."]},
+ {id:"l2",cat:"lunch",name:"Harissa chicken & pearl couscous salad with preserved-lemon dressing",chef:"Olive Magazine",source:"Olive Magazine",url:"https://www.olivemagazine.com/recipes/quick-and-easy/harissa-chicken-and-couscous-salad-with-preserved-lemon-dressing/",serves:2,kcal:620,protein:50.2,carbs:27,carbType:"net",prep:10,cook:20,
+  ing:[{item:"Chicken breast",qty:2,unit:"",aisle:"Meat & Seafood"},{item:"Rose harissa",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Pearl couscous",qty:40,unit:"g",aisle:"Pantry & Dry"},{item:"Red onion",qty:1,unit:"",aisle:"Produce"},{item:"Red pepper",qty:1,unit:"",aisle:"Produce"},{item:"Cucumber",qty:0.5,unit:"",aisle:"Produce"},{item:"Parsley",qty:null,unit:"",aisle:"Produce"},{item:"Coriander",qty:null,unit:"",aisle:"Produce"},{item:"Hazelnuts",qty:20,unit:"g",aisle:"Pantry & Dry"},{item:"Preserved lemons",qty:2,unit:"",aisle:"Pantry & Dry"},{item:"Olive oil",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"}],
+  method:["Heat oven to 220C. Season the chicken, brush all over with the harissa and roast on a lined tray for 20 minutes until charred and cooked through; rest, then slice.","Put the pearl couscous in a pan of boiling salted water and simmer 6-8 minutes until just tender; drain and cool slightly.","Make the dressing: finely chop the preserved lemon rind and whisk with the olive oil and lemon juice; season.","Toss the couscous with the diced red onion, pepper, cucumber and torn herbs and most of the dressing.","Divide between 2 bowls, top with the sliced harissa chicken and toasted hazelnuts, and spoon over the remaining dressing."],
+  swaps:["Use mild harissa if you are sensitive to heat.","Swap hazelnuts for toasted pine nuts, or omit for nut-free.","No preserved lemon? Use 1 tsp lemon zest with a pinch of salt.","For fewer carbs still, halve the pearl couscous and add extra cucumber and pepper."]},
  {id:"l3",cat:"lunch",name:"Smoky red lentil & chorizo soup with paprika & yogurt swirl",chef:"BBC Good Food",source:"BBC Good Food ME",url:"https://www.bbcgoodfoodme.com/recipes/red-lentil-and-chorizo-soup/",serves:6,kcal:260,protein:18,carbs:16,carbType:"total",prep:10,cook:50,
   ing:[{item:"Olive oil",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Chorizo",qty:200,unit:"g",aisle:"Meat & Seafood"},{item:"Onion",qty:1,unit:"",aisle:"Produce"},{item:"Carrots",qty:2,unit:"",aisle:"Produce"},{item:"Cumin seeds",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Garlic",qty:3,unit:"clove",aisle:"Produce"},{item:"Smoked paprika",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Red wine vinegar",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Red lentils",qty:250,unit:"g",aisle:"Pantry & Dry"},{item:"Canned tomatoes",qty:2,unit:"can",aisle:"Pantry & Dry"},{item:"Chicken stock",qty:850,unit:"ml",aisle:"Pantry & Dry"},{item:"Yogurt",qty:null,unit:"",aisle:"Dairy & Chilled"}],
   method:["Fry the diced chorizo until crisp; lift out, leaving the oil.","Soften onion, carrots and cumin in the fat for 10 minutes, then add garlic for 1 minute.","Add paprika, a splash of vinegar, then the lentils, tomatoes and stock.","Simmer 30 minutes until the lentils are tender; blitz until nearly smooth.","Serve with a yogurt swirl and the crisp chorizo on top."],
   swaps:["Use veggie chorizo and vegetable stock to make it meat-free.","Swap the yogurt for low-fat creme fraiche.","Serve with cucumber sticks instead of bread to keep it low-carb."]},
- {id:"l4",cat:"lunch",name:"Honey-sesame grilled halloumi Greek salad",chef:"Sophie Godwin",source:"Sainsbury's Magazine",url:"https://www.sainsburysmagazine.co.uk/recipes/mains/greek-salad-with-halloumi",serves:4,kcal:460,protein:24,carbs:35,carbType:"total",prep:25,cook:5,
-  ing:[{item:"Tomatoes",qty:500,unit:"g",aisle:"Produce"},{item:"Cucumber",qty:1,unit:"",aisle:"Produce"},{item:"Red onion",qty:1,unit:"",aisle:"Produce"},{item:"Black olives",qty:60,unit:"g",aisle:"Pantry & Dry"},{item:"Dried oregano",qty:1.5,unit:"tsp",aisle:"Pantry & Dry"},{item:"Olive oil",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red wine vinegar",qty:0.5,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Pittas",qty:3,unit:"",aisle:"Bakery"},{item:"Halloumi",qty:225,unit:"g",aisle:"Dairy & Chilled"},{item:"Honey",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Sesame seeds",qty:1.5,unit:"tbsp",aisle:"Pantry & Dry"}],
-  method:["Chop the tomatoes and toss with cucumber, red onion, olives, oregano, olive oil and vinegar; season.","Toast the pittas, tear into pieces and fold through the salad.","Dry-fry the halloumi slices 2 minutes a side until golden.","Drizzle in the honey and scatter the sesame seeds, tossing to coat.","Top the salad with the sticky halloumi and serve."],
-  swaps:["Omit the pitta to cut roughly 15g carbs.","Use vegan halloumi for dairy-free.","Swap honey for a sugar-free syrup."]},
- {id:"l5",cat:"lunch",name:"Open steak sandwich with balsamic shallots, horseradish & rocket",chef:"Olive Magazine",source:"Olive Magazine",url:"https://www.olivemagazine.com/recipes/open-steak-sandwich-with-balsamic-shallots/",serves:2,kcal:354,protein:26,carbs:31.2,carbType:"total",prep:5,cook:20,
-  ing:[{item:"Olive oil",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Shallots",qty:8,unit:"",aisle:"Produce"},{item:"Balsamic vinegar",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Fillet steak",qty:2,unit:"",aisle:"Meat & Seafood"},{item:"Creme fraiche",qty:1,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Horseradish",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Sourdough",qty:2,unit:"slice",aisle:"Bakery"},{item:"Rocket",qty:1,unit:"handful",aisle:"Produce"}],
-  method:["Fry the sliced shallots gently 10-12 minutes until soft, add the balsamic and bubble until evaporated.","Season and griddle the steaks 2-3 minutes a side; rest.","Mix the creme fraiche with the horseradish.","Griddle the sourdough until charred.","Spread with horseradish cream, top with shallots, sliced steak and rocket."],
-  swaps:["Use lettuce leaves or a low-carb wrap instead of sourdough.","Swap fillet for sirloin to save money.","Use Greek yogurt instead of creme fraiche."]},
+ {id:"l4",cat:"lunch",name:"Classic Greek salad with feta",chef:"Lisa Bryan",source:"Downshiftology",url:"https://downshiftology.com/recipes/greek-salad/",serves:4,kcal:396,protein:7,carbs:10,carbType:"net",prep:5,cook:0,
+  ing:[{item:"Cucumber",qty:1,unit:"",aisle:"Produce"},{item:"Cherry tomatoes",qty:1,unit:"pint",aisle:"Produce"},{item:"Green pepper",qty:1,unit:"",aisle:"Produce"},{item:"Red onion",qty:0.5,unit:"",aisle:"Produce"},{item:"Kalamata olives",qty:0.5,unit:"cup",aisle:"Pantry & Dry"},{item:"Feta",qty:120,unit:"g",aisle:"Dairy & Chilled"},{item:"Red wine vinegar",qty:0.33,unit:"cup",aisle:"Pantry & Dry"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"},{item:"Dijon mustard",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Garlic",qty:2,unit:"clove",aisle:"Produce"},{item:"Dried oregano",qty:0.5,unit:"tsp",aisle:"Pantry & Dry"},{item:"Olive oil",qty:0.5,unit:"cup",aisle:"Pantry & Dry"}],
+  method:["Add the diced cucumber, halved tomatoes, diced pepper, sliced red onion, olives and crumbled feta to a large bowl.","Whisk the red wine vinegar, lemon juice, Dijon, garlic, oregano, salt and pepper.","Whisking, drizzle in the olive oil until emulsified.","Pour over the salad, toss gently and serve.","For a lighter dressing, use 3 tbsp oil instead of half a cup."],
+  swaps:["Add grilled chicken or chickpeas to make it a fuller protein lunch.","Reduce olive oil to 3 tbsp to roughly halve the calories.","Use block feta in brine for firmer texture and less salt."]},
+ {id:"l5",cat:"lunch",name:"Open steak sandwich with balsamic shallots, horseradish & rocket",chef:"Olive Magazine",source:"Olive Magazine (adapted, low-carb bread)",url:"https://www.olivemagazine.com/recipes/open-steak-sandwich-with-balsamic-shallots/",serves:2,kcal:568,protein:56.7,carbs:22,carbType:"total",prep:5,cook:20,
+  ing:[{item:"Olive oil",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Shallots",qty:8,unit:"",aisle:"Produce"},{item:"Balsamic vinegar",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Fillet steak",qty:2,unit:"",aisle:"Meat & Seafood"},{item:"Creme fraiche",qty:1,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Horseradish",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Low-carb bread",qty:2,unit:"slice",aisle:"Bakery"},{item:"Rocket",qty:1,unit:"handful",aisle:"Produce"}],
+  method:["Fry the sliced shallots gently 10-12 minutes until soft, add the balsamic and bubble until evaporated.","Season and griddle the steaks 2-3 minutes a side; rest.","Mix the creme fraiche with the horseradish.","Toast the low-carb bread.","Spread with horseradish cream, top with shallots, sliced steak and rocket."],
+  swaps:["Swap fillet for sirloin to save money.","Use Greek yogurt instead of creme fraiche.","Pile onto rocket alone (no bread) to go lower still."]},
  {id:"l6",cat:"lunch",name:"Open-faced tuna melt with cheddar, tomato & crunchy veg",chef:"Gina Homolka",source:"Skinnytaste",url:"https://www.skinnytaste.com/skinny-tuna-melt/",serves:2,kcal:231,protein:28.5,carbs:14.5,carbType:"total",prep:5,cook:5,
   ing:[{item:"Canned tuna",qty:1,unit:"can",aisle:"Pantry & Dry"},{item:"Carrots",qty:0.25,unit:"cup",aisle:"Produce"},{item:"Celery",qty:0.25,unit:"cup",aisle:"Produce"},{item:"Red onion",qty:1,unit:"tbsp",aisle:"Produce"},{item:"Mayonnaise",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red wine vinegar",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Whole wheat bread",qty:2,unit:"slice",aisle:"Bakery"},{item:"Cheddar",qty:2,unit:"slice",aisle:"Dairy & Chilled"},{item:"Tomato",qty:2,unit:"slice",aisle:"Produce"}],
   method:["Mix the drained tuna with minced carrot, celery, onion, mayo, vinegar and seasoning.","Lay the bread in an oiled pan over low heat; top each with a cheese slice.","Spoon over the tuna salad and add a tomato slice.","Cook on low until the cheese melts and the bread is toasty."],
@@ -241,10 +241,10 @@ const MEALS=[
   ing:[{item:"Turkey mince",qty:225,unit:"g",aisle:"Meat & Seafood"},{item:"Courgette",qty:1,unit:"",aisle:"Produce"},{item:"Onion",qty:20,unit:"g",aisle:"Produce"},{item:"Parsley",qty:null,unit:"",aisle:"Produce"},{item:"Egg white",qty:1,unit:"",aisle:"Dairy & Chilled"},{item:"Panko breadcrumbs",qty:11,unit:"g",aisle:"Pantry & Dry"},{item:"Garlic powder",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Dried oregano",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Olive oil",qty:0.5,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red lentil pasta",qty:45,unit:"g",aisle:"Pantry & Dry"},{item:"Garlic",qty:1,unit:"clove",aisle:"Produce"},{item:"Crushed tomatoes",qty:182,unit:"g",aisle:"Pantry & Dry"},{item:"Dried basil",qty:null,unit:"",aisle:"Pantry & Dry"}],
   method:["Cook the red lentil pasta and set aside.","Mix turkey, grated and squeezed courgette, onion, parsley, egg white, breadcrumbs, garlic powder and oregano; roll into 15 meatballs.","Brown the meatballs in oil for 13-15 minutes until cooked through.","In the same pan cook the minced garlic, add crushed tomatoes and basil, then return the meatballs.","Spoon over the pasta and finish with basil and parmesan."],
   swaps:["Use ground almonds instead of breadcrumbs for gluten-free.","Use spiralised courgette instead of pasta for very low carb.","Use chicken mince for a change."]},
- {id:"d8",cat:"dinner",name:"Greek-style chicken traybake with feta, olives, tomatoes & lemon",chef:"Janine Ratcliffe",source:"Olive Magazine",url:"https://www.olivemagazine.com/recipes/family/mediterranean-chicken-traybake/",serves:4,kcal:582,protein:33.7,carbs:44.8,carbType:"total",prep:10,cook:60,
-  ing:[{item:"Charlotte potatoes",qty:750,unit:"g",aisle:"Produce"},{item:"Olive oil",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red onion",qty:1,unit:"",aisle:"Produce"},{item:"Garlic",qty:1,unit:"bulb",aisle:"Produce"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"},{item:"Chicken thighs",qty:8,unit:"",aisle:"Meat & Seafood"},{item:"Baby plum tomatoes",qty:12,unit:"",aisle:"Produce"},{item:"White wine",qty:125,unit:"ml",aisle:"Other"},{item:"Mixed olives",qty:80,unit:"g",aisle:"Pantry & Dry"},{item:"Feta",qty:100,unit:"g",aisle:"Dairy & Chilled"},{item:"Oregano",qty:1,unit:"handful",aisle:"Produce"}],
-  method:["Heat oven to 200C. Toss the halved potatoes in oil, season and roast 20 minutes.","Add onion wedges, garlic cloves, lemon wedges and chicken thighs; roast another 20 minutes.","Turn up to 220C, add tomatoes and olives and pour in the wine; roast a final 20 minutes.","Crumble over the feta and scatter the oregano.","Serve straight from the tray."],
-  swaps:["Use courgette and aubergine instead of potatoes to lower carbs.","Use drumsticks instead of thighs to save money.","Use stock and lemon instead of wine."]},
+ {id:"d8",cat:"dinner",name:"Greek-style chicken traybake with feta, olives & tomatoes",chef:"Janine Ratcliffe",source:"Olive Magazine (adapted, lower-carb)",url:"https://www.olivemagazine.com/recipes/family/mediterranean-chicken-traybake/",serves:4,kcal:480,protein:33.1,carbs:20,carbType:"total",prep:10,cook:55,
+  ing:[{item:"Cauliflower",qty:500,unit:"g",aisle:"Produce"},{item:"Courgette",qty:250,unit:"g",aisle:"Produce"},{item:"Olive oil",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red onion",qty:1,unit:"",aisle:"Produce"},{item:"Garlic",qty:1,unit:"bulb",aisle:"Produce"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"},{item:"Chicken thighs",qty:8,unit:"",aisle:"Meat & Seafood"},{item:"Baby plum tomatoes",qty:12,unit:"",aisle:"Produce"},{item:"White wine",qty:125,unit:"ml",aisle:"Other"},{item:"Mixed olives",qty:80,unit:"g",aisle:"Pantry & Dry"},{item:"Feta",qty:100,unit:"g",aisle:"Dairy & Chilled"},{item:"Oregano",qty:1,unit:"handful",aisle:"Produce"}],
+  method:["Heat oven to 200C. Toss the cauliflower and courgette chunks in oil, season and roast 15 minutes.","Add onion wedges, garlic cloves, lemon wedges and chicken thighs; roast another 20 minutes.","Turn up to 220C, add tomatoes and olives and pour in the wine; roast a final 20 minutes.","Crumble over the feta and scatter the oregano.","Serve straight from the tray."],
+  swaps:["Add aubergine to the veg mix for variety.","Use drumsticks instead of thighs to save money.","Use stock and lemon instead of wine."]},
 
  {id:"s1",cat:"snack",name:"Cinnamon Greek yogurt with fresh strawberries",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://fdc.nal.usda.gov/fdc-app.html#/food-details/170903/nutrients",serves:1,kcal:203,protein:25,carbs:15.6,carbType:"total",prep:3,cook:0,
   ing:[{item:"Greek yogurt",qty:1,unit:"cup",aisle:"Dairy & Chilled"},{item:"Strawberries",qty:0.5,unit:"cup",aisle:"Produce"},{item:"Cinnamon",qty:null,unit:"",aisle:"Pantry & Dry"}],
@@ -258,10 +258,10 @@ const MEALS=[
   ing:[{item:"Carrots",qty:2,unit:"",aisle:"Produce"},{item:"Hummus",qty:30,unit:"g",aisle:"Dairy & Chilled"}],
   method:["Cut the carrots into batons.","Serve alongside a pot of hummus."],
   swaps:["Use celery sticks to cut carbs further.","Try roasted red pepper hummus."]},
- {id:"s4",cat:"snack",name:"Apple slices with natural peanut butter",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://fns-prod.azureedge.us/sites/default/files/resource-files/100396.pdf",serves:1,kcal:295,protein:7.5,carbs:33.1,carbType:"total",prep:3,cook:0,
-  ing:[{item:"Apple",qty:1,unit:"",aisle:"Produce"},{item:"Peanut butter",qty:2,unit:"tbsp",aisle:"Pantry & Dry"}],
-  method:["Core and slice the apple.","Serve with peanut butter to dip or spread."],
-  swaps:["Use almond butter for slightly fewer carbs.","Choose a tart Granny Smith to lower the sugar load."]},
+ {id:"s4",cat:"snack",name:"Apple slices with natural peanut butter",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://fns-prod.azureedge.us/sites/default/files/resource-files/100396.pdf",serves:1,kcal:247,protein:7.2,carbs:20.6,carbType:"total",prep:3,cook:0,
+  ing:[{item:"Apple",qty:0.5,unit:"",aisle:"Produce"},{item:"Peanut butter",qty:2,unit:"tbsp",aisle:"Pantry & Dry"}],
+  method:["Core and slice half an apple.","Serve with the peanut butter to dip or spread."],
+  swaps:["Use almond butter for slightly fewer carbs.","Choose a tart Granny Smith to lower the sugar load.","Swap the apple for celery sticks to go very low-carb."]},
  {id:"s5",cat:"snack",name:"Turkey & mozzarella cheese roll-ups",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://fns-prod.azureedge.us/sites/default/files/resource-files/100121.pdf",serves:1,kcal:284,protein:34,carbs:2.2,carbType:"total",prep:5,cook:0,
   ing:[{item:"Sliced turkey",qty:100,unit:"g",aisle:"Meat & Seafood"},{item:"Cheese sticks",qty:2,unit:"",aisle:"Dairy & Chilled"}],
   method:["Lay the turkey slices flat.","Place half a cheese stick at one end and roll up.","Secure with a cocktail stick if needed."],
@@ -334,10 +334,8 @@ const legend=document.getElementById("legend");
 const tally=document.getElementById("tally");
 const fmt=n=>{n=Math.round(n*100)/100;return Number.isInteger(n)?String(n):String(n).replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,'');};
 const round=(n,d)=>{const f=Math.pow(10,d||0);return Math.round(n*f)/f;};
-function targetVal(){return Math.max(100,Math.min(1200,parseInt(document.getElementById("target").value,10)||500));}
-function targetOn(){return document.getElementById("targetOn").checked;}
-function isMeal(cat){return MEAL_CATS.indexOf(cat)>=0;}
-function factor(m){return (targetOn()&&isMeal(m.cat))?(targetVal()/m.kcal):1;}
+function capVal(){return Math.max(200,Math.min(1200,parseInt(document.getElementById("cap").value,10)||600));}
+function factor(m){const c=capVal();return m.kcal>c?(c/m.kcal):1;}
 function macroOf(m){const k=factor(m);return {kcal:Math.round(m.kcal*k),protein:round(m.protein*k,1),carbs:round(m.carbs*k,1),scaled:k!==1};}
 function normUnit(u){u=(u||"").toLowerCase().trim();if(u.length>2&&u.charAt(u.length-1)==="s")u=u.slice(0,-1);return u;}
 function isCountUnit(u){return COUNT_UNITS.indexOf((u||"").toLowerCase().trim())>=0;}
@@ -349,14 +347,14 @@ function dispAmt(qty,unit){if(qty==null)return "as needed";let v=qty;if(isCountU
 
 function buildLegend(){CAT_ORDER.forEach(c=>{const s=document.createElement("span");s.innerHTML='<span class="dot" style="background:'+CATS[c].color+'"></span>'+CATS[c].label;legend.appendChild(s);});}
 
-function carbTag(m){return '<span class="c">'+macroOf(m).carbs+'g carb'+(m.carbType==="net"?" (net)":"")+'</span>';}
+function carbTag(m){const x=macroOf(m);const over=x.carbs>25;return '<span class="c'+(over?' over':'')+'">'+x.carbs+'g carb'+(m.carbType==="net"?" (net)":"")+(over?' âš ':'')+'</span>';}
 
 function recipeHtml(m){
   let ing='';
   m.ing.forEach(g=>{ing+='<li>'+dispAmt(batchQty(m,g),g.unit)+' &mdash; '+g.item+'</li>';});
   let steps='';m.method.forEach(s=>{steps+='<li>'+s+'</li>';});
   let sw='';m.swaps.forEach(s=>{sw+='<li>'+s+'</li>';});
-  const scaledNote=(factor(m)!==1)?' &middot; scaled to '+targetVal()+' kcal/portion':'';
+  const scaledNote=(factor(m)!==1)?' &middot; capped at '+capVal()+' kcal/portion':'';
   return '<details class="recipe"><summary>Recipe, method &amp; swaps</summary><div class="recipe-body">'+
     '<div class="rmeta">'+m.chef+' &middot; <a href="'+m.url+'" target="_blank" rel="noopener">'+m.source+'</a> &middot; Prep '+m.prep+'m &middot; Cook '+m.cook+'m</div>'+
     '<div class="rpub">As published: '+m.kcal+' kcal &middot; '+m.protein+'g protein &middot; '+m.carbs+'g carbs ('+m.carbType+') per portion (source serves '+m.serves+')</div>'+
@@ -477,32 +475,32 @@ function render(){
       html+='<tr><td><span class="dot" style="background:'+CATS[cat].color+';margin-right:6px"></span>'+m.name+'</td><td class="num">'+x.kcal+'</td><td class="num">'+round(x.protein,1)+'g</td><td class="num">'+round(x.carbs,1)+'g'+(m.carbType==="net"?" net":"")+'</td></tr>';
     });});
     html+='<tr class="tot"><td>One portion of each</td><td class="num">'+Math.round(tK)+'</td><td class="num">'+round(tP,1)+'g</td><td class="num">'+round(tC,1)+'g</td></tr>';
-    html+='</tbody></table><div class="nutri-note">Figures are per single portion. Meals are '+(targetOn()?'scaled to '+targetVal()+' kcal/portion':'shown at their published serving size')+'; snacks, sauces &amp; puddings always show their true published values. Source figures and links are in each dish&rsquo;s recipe panel above.</div>';
+    html+='</tbody></table><div class="nutri-note">Figures are per single portion. Portions are capped at '+capVal()+' kcal (heavier recipes scaled down; lighter ones as published). Carbs are tagged net/total as each source publishes; the aim is 25g or under. Source figures and links are in each dish&rsquo;s recipe panel above.</div>';
     body.innerHTML=html;
   }
 }
 function listAsText(){
   if(!lastSelected.length)return "";
   if(view==="meal"){
-    let out="ESTATE GALLEY — BY MEAL\n";
+    let out="ESTATE GALLEY â€” BY MEAL\n";
     CAT_ORDER.forEach(cat=>{lastSelected.filter(m=>m.cat===cat).forEach(m=>{
       const b=state[m.id];out+="\n"+m.name+(b>1?(" x"+b):"")+"\n";
-      m.ing.forEach(g=>{out+="  - "+g.item+" — "+dispAmt(orderQty(m,g,b),g.unit)+"\n";});
+      m.ing.forEach(g=>{out+="  - "+g.item+" â€” "+dispAmt(orderQty(m,g,b),g.unit)+"\n";});
     });});
     return out;
   }
   if(view==="nutri"){
-    let out="ESTATE GALLEY — NUTRITION (per portion)\n";
-    CAT_ORDER.forEach(cat=>{lastSelected.filter(m=>m.cat===cat).forEach(m=>{const x=macroOf(m);out+="\n"+m.name+"\n  "+x.kcal+" kcal · "+round(x.protein,1)+"g protein · "+round(x.carbs,1)+"g carbs"+(m.carbType==="net"?" (net)":"")+"\n";});});
+    let out="ESTATE GALLEY â€” NUTRITION (per portion)\n";
+    CAT_ORDER.forEach(cat=>{lastSelected.filter(m=>m.cat===cat).forEach(m=>{const x=macroOf(m);out+="\n"+m.name+"\n  "+x.kcal+" kcal Â· "+round(x.protein,1)+"g protein Â· "+round(x.carbs,1)+"g carbs"+(m.carbType==="net"?" (net)":"")+"\n";});});
     return out;
   }
   const agg=aggregateOrder();
-  let out="ESTATE GALLEY — SHOPPING LIST\n";
+  let out="ESTATE GALLEY â€” SHOPPING LIST\n";
   AISLE_ORDER.forEach(a=>{
     const items=Object.keys(agg).map(k=>agg[k]).filter(i=>i.aisle===a).sort((x,y)=>x.item.localeCompare(y.item));
     if(!items.length)return;
     out+="\n"+a.toUpperCase()+"\n";
-    items.forEach(i=>{let q=i.qty==null?"as needed":(fmt(i.count?Math.ceil(i.qty-1e-9):round(i.qty,1))+(i.unit?(" "+i.unit):""));out+="  [ ] "+i.item+" — "+q+"\n";});
+    items.forEach(i=>{let q=i.qty==null?"as needed":(fmt(i.count?Math.ceil(i.qty-1e-9):round(i.qty,1))+(i.unit?(" "+i.unit):""));out+="  [ ] "+i.item+" â€” "+q+"\n";});
   });
   return out;
 }
@@ -524,8 +522,7 @@ function wire(){
   document.getElementById("tabNutri").addEventListener("click",()=>{view="nutri";flagTabs();render();});
   document.getElementById("print").addEventListener("click",()=>window.print());
   document.getElementById("copy").addEventListener("click",e=>copyList(e.currentTarget));
-  document.getElementById("target").addEventListener("input",refreshNutrition);
-  document.getElementById("targetOn").addEventListener("change",refreshNutrition);
+  document.getElementById("cap").addEventListener("input",refreshNutrition);
 }
 try{ buildLegend(); buildMenu(); wire(); }
 catch(e){ if(menu) menu.innerHTML='<div class="err">Build error: '+(e&&e.message?e.message:e)+'</div>'; }
