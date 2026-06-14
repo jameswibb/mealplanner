@@ -2,7 +2,14 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d2d44">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Galley">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231d2d44'/%3E%3Crect x='9' y='9' width='82' height='82' rx='12' fill='none' stroke='%23b5642e' stroke-width='3'/%3E%3Ctext x='50' y='65' font-family='Georgia,serif' font-size='40' fill='%23f7f3e9' text-anchor='middle'%3EEG%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231d2d44'/%3E%3Crect x='9' y='9' width='82' height='82' rx='12' fill='none' stroke='%23b5642e' stroke-width='3'/%3E%3Ctext x='50' y='65' font-family='Georgia,serif' font-size='40' fill='%23f7f3e9' text-anchor='middle'%3EEG%3C/text%3E%3C/svg%3E">
 <title>Estate Galley — Provisioning Planner</title>
 <style>
   :root{--navy:#1d2d44;--parchment:#f7f3e9;--paper:#fffdf7;--ink:#2b2b2b;--copper:#b5642e;--rule:#ddd3ba;--muted:#6b6451;--green:#4a7a3d;}
@@ -82,6 +89,34 @@
   .empty{color:var(--muted);font-style:italic;padding:14px 0}
   footer{margin:22px 0 40px;font-size:.78rem;color:var(--muted);text-align:center}
   footer a{color:var(--copper)}
+  :root{color-scheme:light}
+  header.manifest,.controls,section.cat,.out{box-shadow:0 1px 4px rgba(29,45,68,.07)}
+  .meal{transition:background .15s}
+  .meal.on{background:#fbf7ec;box-shadow:inset 3px 0 0 var(--cat,var(--navy))}
+  .rmeta a{text-decoration:none;background:#f3eede;border:1px solid var(--rule);border-radius:999px;padding:1px 8px}
+  @media(max-width:520px){
+    .wrap{padding:12px}
+    h1{font-size:1.3rem}
+    header.manifest{padding:14px}
+    .crest{font-size:.66rem}
+    .sub{font-size:.86rem}
+    .controls{gap:10px 12px;padding:12px}
+    .controls label{font-size:.85rem}
+    #generate{flex:1 1 100%;order:5;padding:12px;font-size:1rem}
+    #suggest,#clear{flex:1}
+    .meal{padding:12px}
+    .meal>input[type=checkbox]{width:24px;height:24px}
+    .qty button{padding:5px 13px;font-size:1.05rem}
+    .qty .v{min-width:34px}
+    details.recipe summary{padding:6px 0}
+    .cat-head{font-size:1rem}
+    .out-bar{gap:6px}
+    .tabs{flex:1 1 100%}
+    .tabs button{flex:1}
+    .item .q{min-width:72px}
+    table.nutri th,table.nutri td{padding:6px 4px;font-size:.82rem}
+    footer{margin:18px 0 60px}
+  }
   @media print{body{background:#fff}.controls,.legend,section.cat,.tabs,.no-print,header.manifest:before,.badge{display:none!important}.out{border:none}.wrap{max-width:100%}.out-bar{border:none;padding-left:0}}
 </style>
 </head>
@@ -89,7 +124,7 @@
 <div class="wrap">
   <header class="manifest">
     <div class="crest">The Estate — Galley Provisioning</div>
-    <h1>Provisioning Planner <span class="badge">BUILD 5</span></h1>
+    <h1>Provisioning Planner <span class="badge">BUILD 6</span></h1>
     <p class="sub">Pick dishes, set a calorie target, and the planner scales the recipes &amp; shopping accordingly. Every recipe is cooked as <strong>2 portions</strong>; the &times; control orders more batches.</p>
   </header>
   <div class="controls no-print">
@@ -346,7 +381,7 @@ function buildMenu(){
     head.innerHTML='<span>'+CATS[cat].label+'</span><span class="n">'+list.length+' to choose</span>';
     sec.appendChild(head);
     list.forEach(m=>{
-      const row=document.createElement("div");row.className="meal";
+      const row=document.createElement("div");row.className="meal";row.style.setProperty("--cat",CATS[cat].color);
       const cb=document.createElement("input");cb.type="checkbox";cb.id="cb_"+m.id;
       const body=document.createElement("div");body.className="body";
       body.innerHTML='<span class="name">'+m.name+'</span>'+
@@ -362,6 +397,7 @@ function buildMenu(){
 function renderQty(id){
   const el=document.getElementById("qty_"+id);if(!el)return;
   const n=state[id]||0;
+  const mrow=el.closest(".meal");if(mrow)mrow.classList.toggle("on",n>0);
   if(n>0){
     el.innerHTML='<button data-d="-1" aria-label="fewer">&minus;</button><span class="v">'+n+'&times;</span><button data-d="1" aria-label="more">+</button>';
     el.querySelectorAll("button").forEach(b=>b.addEventListener("click",e=>{
