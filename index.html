@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -159,183 +159,3790 @@ const COUNT_UNITS=["","whole","large","medium","small","clove","head","stick","s
 
 // Each dish: nutrition is PER PORTION (= source per-serving). ing quantities are for `serves` servings.
 const MEALS=[
- {id:"b1",cat:"breakfast",name:"Shakshuka with crumbled feta â€” spiced tomato & pepper baked eggs",chef:"Yumna Jawad",source:"Feel Good Foodie",url:"https://feelgoodfoodie.net/recipe/shakshuka-with-feta/",serves:5,kcal:163,protein:9,carbs:9,carbType:"total",prep:10,cook:42,
-  ing:[{item:"Olive oil",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Onion",qty:1,unit:"",aisle:"Produce"},{item:"Red pepper",qty:1,unit:"",aisle:"Produce"},{item:"Garlic",qty:2,unit:"clove",aisle:"Produce"},{item:"Canned tomatoes",qty:2,unit:"can",aisle:"Pantry & Dry"},{item:"Ground cumin",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Paprika",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Ground coriander",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Eggs",qty:5,unit:"",aisle:"Dairy & Chilled"},{item:"Feta",qty:120,unit:"g",aisle:"Dairy & Chilled"},{item:"Fresh coriander",qty:null,unit:"",aisle:"Produce"}],
-  method:["Heat the oven to 190C. Soften the sliced onion and pepper in olive oil over medium heat for about 15 minutes until starting to caramelise, then add garlic for a minute more.","Add the tomatoes, cumin, paprika and ground coriander; season and simmer 10-15 minutes until thick.","Stir in the feta, then make shallow nests in the sauce.","Crack an egg into each nest, season, and bake 8-12 minutes until the whites are just set.","Scatter with fresh coriander and serve from the pan."],
-  swaps:["Dairy-free: omit feta and add a little extra salt.","Lower-carb: halve the tomatoes and add sliced courgette.","Extra protein: stir in a drained tin of chickpeas before baking."]},
- {id:"b2",cat:"breakfast",name:"Silky smoked salmon & chive scrambled eggs",chef:"Amy Nash",source:"House of Nash Eats",url:"https://houseofnasheats.com/smoked-salmon-scrambled-eggs/",serves:2,kcal:218,protein:17,carbs:1,carbType:"total",prep:5,cook:5,
-  ing:[{item:"Butter",qty:1,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Eggs",qty:4,unit:"",aisle:"Dairy & Chilled"},{item:"Milk",qty:2,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Smoked salmon",qty:60,unit:"g",aisle:"Meat & Seafood"},{item:"Chives",qty:null,unit:"",aisle:"Produce"}],
-  method:["Melt butter in a non-stick pan over medium heat.","Whisk eggs with milk; season with pepper (go easy on salt).","Cook slowly, stirring every 15 seconds, until soft curds form but eggs aren't set.","Fold in the smoked salmon and cook until just set but still glossy.","Off the heat, scatter with chives and serve."],
-  swaps:["Dairy-free: use olive oil and oat cream.","Budget: swap salmon for hot-smoked trout or tinned wild salmon.","Higher-protein: add an extra egg and more salmon."]},
- {id:"b3",cat:"breakfast",name:"Vanilla chia pudding with berries",chef:"Minimalist Baker",source:"Minimalist Baker",url:"https://minimalistbaker.com/how-to-make-chia-pudding/",serves:4,kcal:164,protein:3.3,carbs:5.5,carbType:"net",prep:5,cook:0,
-  ing:[{item:"Unsweetened almond milk",qty:1.5,unit:"cup",aisle:"Dairy & Chilled"},{item:"Chia seeds",qty:0.5,unit:"cup",aisle:"Pantry & Dry"},{item:"Erythritol/monk-fruit syrup",qty:1.5,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Vanilla extract",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Mixed berries",qty:null,unit:"",aisle:"Produce"}],
-  method:["Whisk the almond milk, chia seeds, sweetener and vanilla together in a bowl until well combined.","Cover and chill overnight (at least 6 hours) until thick and creamy.","If too thin, stir in a little more chia and chill another hour.","Spoon into bowls and top with fresh berries; keeps up to 5 days."],
-  swaps:["Use monk-fruit or erythritol syrup (not stevia) to keep net carbs ~2.5g.","Full-fat coconut milk for a richer pudding; almond milk for the lightest.","Stir in a tbsp of Greek yogurt or a scoop of vanilla protein per serving to lift the protein."]},
- {id:"b4",cat:"breakfast",name:"Mini spinach, bacon & Gruyere frittata muffins",chef:"Lisa",source:"Lisa's Dinnertime Dish",url:"https://lisasdinnertimedish.com/mini-bacon-gruyere-spinach-frittatas/",serves:6,kcal:198,protein:15,carbs:2,carbType:"total",prep:15,cook:18,
-  ing:[{item:"Eggs",qty:6,unit:"",aisle:"Dairy & Chilled"},{item:"Milk",qty:80,unit:"ml",aisle:"Dairy & Chilled"},{item:"Bacon",qty:4,unit:"rasher",aisle:"Meat & Seafood"},{item:"Spinach",qty:90,unit:"g",aisle:"Produce"},{item:"Garlic",qty:1,unit:"clove",aisle:"Produce"},{item:"Gruyere",qty:85,unit:"g",aisle:"Dairy & Chilled"}],
-  method:["Heat oven to 175C. Whisk eggs, milk, salt and pepper.","Crisp the diced bacon, remove, then wilt the spinach and garlic in the fat.","Grease a 12-cup muffin tin; divide bacon, spinach and Gruyere between the cups.","Pour in the egg mix to two-thirds full and bake 15-18 minutes until set."],
-  swaps:["Lower-fat: use smoked turkey rashers and a mature cheddar.","Vegetarian: omit bacon, add sun-dried tomatoes.","Already gluten-free â€” check your bacon."]},
- {id:"b5",cat:"breakfast",name:"Greek yogurt bowl with strawberries & cinnamon",chef:"Gitta Grether-Sweeney",source:"Gitta's Kitchen (adapted, lower-carb)",url:"https://www.gittaskitchen.com/berry-and-greek-yogurt-parfait/",serves:1,kcal:120,protein:13,carbs:16,carbType:"total",prep:5,cook:0,
-  ing:[{item:"Greek yogurt",qty:120,unit:"ml",aisle:"Dairy & Chilled"},{item:"Strawberries",qty:1,unit:"cup",aisle:"Produce"},{item:"Cinnamon",qty:null,unit:"",aisle:"Pantry & Dry"}],
-  method:["Hull and slice the strawberries.","Spoon the yogurt into a bowl and pile on the strawberries.","Dust with cinnamon and serve."],
-  swaps:["Add a few raspberries or blueberries for variety.","Higher-protein: stir in a scoop of vanilla protein or extra yogurt.","Dairy-free: use thick coconut yogurt."]},
- {id:"b6",cat:"breakfast",name:"Low-carb toast with cottage cheese & sliced tomatoes",chef:"Ashley Petrie, RDN",source:"Everyday Homemade (adapted, low-carb bread)",url:"https://enwnutrition.com/sourdough-cottage-cheese-toast/",serves:1,kcal:271,protein:26.3,carbs:15,carbType:"total",prep:5,cook:0,
-  ing:[{item:"Low-carb bread",qty:2,unit:"slice",aisle:"Bakery"},{item:"Cottage cheese",qty:110,unit:"g",aisle:"Dairy & Chilled"},{item:"Tomatoes",qty:2,unit:"",aisle:"Produce"},{item:"Sea salt",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Basil",qty:null,unit:"",aisle:"Produce"}],
-  method:["Toast the low-carb bread and cool for a minute.","Spread over the cottage cheese.","Top with sliced tomatoes and season with salt and pepper.","Scatter with basil and eat while crisp."],
-  swaps:["Lactose-free: use lactose-free cottage cheese.","Add a smear of Dijon and a few capers for a sharper hit.","Top with chilli flakes or everything-bagel seasoning."]},
-
- {"id":"b7","cat":"breakfast","name":"Keto Cream Cheese Pancakes","chef":"Katrin Nürnberger","source":"Sugar Free Londoner","url":"https://sugarfreelondoner.com/almond-cream-cheese-pancakes/","serves":4,"kcal":203,"protein":15.9,"carbs":3.3,"carbType":"total","prep":2,"cook":10,"ing":[{"item":"Almond flour (super-fine)","qty":60,"unit":"g","aisle":"Pantry & Dry"},{"item":"Full-fat cream cheese","qty":125,"unit":"g","aisle":"Dairy & Chilled"},{"item":"Eggs","qty":4,"unit":"","aisle":"Dairy & Chilled"},{"item":"Granulated erythritol-monk fruit sweetener","qty":1,"unit":"tsp","aisle":"Pantry & Dry"},{"item":"Ground cinnamon","qty":0.5,"unit":"tsp","aisle":"Pantry & Dry"},{"item":"Butter, for frying","qty":null,"unit":"","aisle":"Dairy & Chilled"}],"method":["Blend the eggs and cream cheese until fluffy.","Add the almond flour, sweetener and cinnamon; blend to a smooth batter.","Fry in melted butter over medium heat, 2-3 min, two small (10-12 cm) pancakes at a time.","Flip once bubbles form in the centre and the edges set; cook 1-2 min more until set."],"swaps":["Sweetener is erythritol-monk fruit (never sugar/honey/stevia).","Serve with raspberries or Greek yogurt rather than syrup (2.3 g net carbs)."]},
-
- {"id":"b8","cat":"breakfast","name":"Keto Chocolate Chaffles","chef":"Katrin Nürnberger","source":"Sugar Free Londoner","url":"https://sugarfreelondoner.com/keto-chocolate-chaffle-recipe/","serves":3,"kcal":129,"protein":10.1,"carbs":4.4,"carbType":"total","prep":5,"cook":9,"ing":[{"item":"Large egg","qty":1,"unit":"","aisle":"Dairy & Chilled"},{"item":"Shredded mozzarella","qty":57,"unit":"g","aisle":"Dairy & Chilled"},{"item":"Cacao or unsweetened cocoa powder","qty":10,"unit":"g","aisle":"Pantry & Dry"},{"item":"Almond flour","qty":18,"unit":"g","aisle":"Pantry & Dry"},{"item":"Baking powder","qty":0.5,"unit":"tsp","aisle":"Pantry & Dry"},{"item":"Powdered erythritol/monk fruit/allulose sweetener","qty":1.5,"unit":"tbsp","aisle":"Pantry & Dry"},{"item":"Vanilla extract (sugar-free)","qty":0.25,"unit":"tsp","aisle":"Pantry & Dry"}],"method":["Add all ingredients to a small bowl and blitz with an immersion blender until smooth.","Heat a mini waffle maker and brush lightly with oil.","Add a third of the batter, spread, and cook ~3 min until crisp.","Rest 15 sec in the iron, then lift onto a wire rack. Repeat for the remaining batter."],"swaps":["Powdered allulose or monk fruit only (never sugar/honey/stevia).","Top with whipped cream and raspberries; for a savoury version omit cocoa and sweetener and add a little more almond flour."]},
-
- {id:"l1",cat:"lunch",name:"Seared tuna Nicoise salad",chef:"Cathy Roma",source:"What Should I Make For...",url:"https://whatshouldimakefor.com/seared-tuna-nicoise-salad/",serves:6,kcal:511,protein:45,carbs:22,carbType:"total",prep:26,cook:4,
-  ing:[{item:"Tuna steaks",qty:900,unit:"g",aisle:"Meat & Seafood"},{item:"Baby potatoes",qty:450,unit:"g",aisle:"Produce"},{item:"Lettuce",qty:1,unit:"head",aisle:"Produce"},{item:"Green beans",qty:225,unit:"g",aisle:"Produce"},{item:"Cucumber",qty:1,unit:"",aisle:"Produce"},{item:"Cherry tomatoes",qty:1,unit:"pint",aisle:"Produce"},{item:"Black olives",qty:0.5,unit:"cup",aisle:"Pantry & Dry"},{item:"Anchovies",qty:1,unit:"tin",aisle:"Pantry & Dry"},{item:"Eggs",qty:3,unit:"",aisle:"Dairy & Chilled"},{item:"Dijon mustard",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Sherry vinegar",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Olive oil",qty:5,unit:"tbsp",aisle:"Pantry & Dry"}],
-  method:["Whisk the Dijon, sherry vinegar, a little garlic powder, salt and pepper, then whisk in the olive oil to a smooth dressing.","Boil the halved baby potatoes until tender; drain and toss with a little dressing.","Blanch the green beans until crisp-tender; cool.","Rub the tuna with oil and seasoning and sear 2 minutes a side, keeping the centre rare; slice thinly.","Lay lettuce over a platter and arrange the potatoes, beans, cucumber, tomatoes, olives, anchovies, eggs and tuna in clusters.","Drizzle with the remaining dressing and serve."],
-  swaps:["Omit the potatoes (use cucumber or artichoke hearts) to drop to ~14g carbs.","Use well-drained tinned tuna in olive oil for a budget, no-cook version.","Skip the anchovies for a milder salad."]},
- {id:"l2",cat:"lunch",name:"Harissa chicken & pearl couscous salad with preserved-lemon dressing",chef:"Olive Magazine",source:"Olive Magazine",url:"https://www.olivemagazine.com/recipes/quick-and-easy/harissa-chicken-and-couscous-salad-with-preserved-lemon-dressing/",serves:2,kcal:620,protein:50.2,carbs:27,carbType:"net",prep:10,cook:20,
-  ing:[{item:"Chicken breast",qty:2,unit:"",aisle:"Meat & Seafood"},{item:"Rose harissa",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Pearl couscous",qty:40,unit:"g",aisle:"Pantry & Dry"},{item:"Red onion",qty:1,unit:"",aisle:"Produce"},{item:"Red pepper",qty:1,unit:"",aisle:"Produce"},{item:"Cucumber",qty:0.5,unit:"",aisle:"Produce"},{item:"Parsley",qty:null,unit:"",aisle:"Produce"},{item:"Coriander",qty:null,unit:"",aisle:"Produce"},{item:"Hazelnuts",qty:20,unit:"g",aisle:"Pantry & Dry"},{item:"Preserved lemons",qty:2,unit:"",aisle:"Pantry & Dry"},{item:"Olive oil",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"}],
-  method:["Heat oven to 220C. Season the chicken, brush all over with the harissa and roast on a lined tray for 20 minutes until charred and cooked through; rest, then slice.","Put the pearl couscous in a pan of boiling salted water and simmer 6-8 minutes until just tender; drain and cool slightly.","Make the dressing: finely chop the preserved lemon rind and whisk with the olive oil and lemon juice; season.","Toss the couscous with the diced red onion, pepper, cucumber and torn herbs and most of the dressing.","Divide between 2 bowls, top with the sliced harissa chicken and toasted hazelnuts, and spoon over the remaining dressing."],
-  swaps:["Use mild harissa if you are sensitive to heat.","Swap hazelnuts for toasted pine nuts, or omit for nut-free.","No preserved lemon? Use 1 tsp lemon zest with a pinch of salt.","For fewer carbs still, halve the pearl couscous and add extra cucumber and pepper."]},
- {id:"l3",cat:"lunch",name:"Smoky red lentil & chorizo soup with paprika & yogurt swirl",chef:"BBC Good Food",source:"BBC Good Food ME",url:"https://www.bbcgoodfoodme.com/recipes/red-lentil-and-chorizo-soup/",serves:6,kcal:260,protein:18,carbs:16,carbType:"total",prep:10,cook:50,
-  ing:[{item:"Olive oil",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Chorizo",qty:200,unit:"g",aisle:"Meat & Seafood"},{item:"Onion",qty:1,unit:"",aisle:"Produce"},{item:"Carrots",qty:2,unit:"",aisle:"Produce"},{item:"Cumin seeds",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Garlic",qty:3,unit:"clove",aisle:"Produce"},{item:"Smoked paprika",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Red wine vinegar",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Red lentils",qty:250,unit:"g",aisle:"Pantry & Dry"},{item:"Canned tomatoes",qty:2,unit:"can",aisle:"Pantry & Dry"},{item:"Chicken stock",qty:850,unit:"ml",aisle:"Pantry & Dry"},{item:"Yogurt",qty:null,unit:"",aisle:"Dairy & Chilled"}],
-  method:["Fry the diced chorizo until crisp; lift out, leaving the oil.","Soften onion, carrots and cumin in the fat for 10 minutes, then add garlic for 1 minute.","Add paprika, a splash of vinegar, then the lentils, tomatoes and stock.","Simmer 30 minutes until the lentils are tender; blitz until nearly smooth.","Serve with a yogurt swirl and the crisp chorizo on top."],
-  swaps:["Use veggie chorizo and vegetable stock to make it meat-free.","Swap the yogurt for low-fat creme fraiche.","Serve with cucumber sticks instead of bread to keep it low-carb."]},
- {id:"l4",cat:"lunch",name:"Classic Greek salad with feta",chef:"Lisa Bryan",source:"Downshiftology",url:"https://downshiftology.com/recipes/greek-salad/",serves:4,kcal:396,protein:7,carbs:10,carbType:"net",prep:5,cook:0,
-  ing:[{item:"Cucumber",qty:1,unit:"",aisle:"Produce"},{item:"Cherry tomatoes",qty:1,unit:"pint",aisle:"Produce"},{item:"Green pepper",qty:1,unit:"",aisle:"Produce"},{item:"Red onion",qty:0.5,unit:"",aisle:"Produce"},{item:"Kalamata olives",qty:0.5,unit:"cup",aisle:"Pantry & Dry"},{item:"Feta",qty:120,unit:"g",aisle:"Dairy & Chilled"},{item:"Red wine vinegar",qty:0.33,unit:"cup",aisle:"Pantry & Dry"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"},{item:"Dijon mustard",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Garlic",qty:2,unit:"clove",aisle:"Produce"},{item:"Dried oregano",qty:0.5,unit:"tsp",aisle:"Pantry & Dry"},{item:"Olive oil",qty:0.5,unit:"cup",aisle:"Pantry & Dry"}],
-  method:["Add the diced cucumber, halved tomatoes, diced pepper, sliced red onion, olives and crumbled feta to a large bowl.","Whisk the red wine vinegar, lemon juice, Dijon, garlic, oregano, salt and pepper.","Whisking, drizzle in the olive oil until emulsified.","Pour over the salad, toss gently and serve.","For a lighter dressing, use 3 tbsp oil instead of half a cup."],
-  swaps:["Add grilled chicken or chickpeas to make it a fuller protein lunch.","Reduce olive oil to 3 tbsp to roughly halve the calories.","Use block feta in brine for firmer texture and less salt."]},
- {id:"l5",cat:"lunch",name:"Open steak sandwich with balsamic shallots, horseradish & rocket",chef:"Olive Magazine",source:"Olive Magazine (adapted, low-carb bread)",url:"https://www.olivemagazine.com/recipes/open-steak-sandwich-with-balsamic-shallots/",serves:2,kcal:568,protein:56.7,carbs:22,carbType:"total",prep:5,cook:20,
-  ing:[{item:"Olive oil",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Shallots",qty:8,unit:"",aisle:"Produce"},{item:"Balsamic vinegar",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Fillet steak",qty:2,unit:"",aisle:"Meat & Seafood"},{item:"Creme fraiche",qty:1,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Horseradish",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Low-carb bread",qty:2,unit:"slice",aisle:"Bakery"},{item:"Rocket",qty:1,unit:"handful",aisle:"Produce"}],
-  method:["Fry the sliced shallots gently 10-12 minutes until soft, add the balsamic and bubble until evaporated.","Season and griddle the steaks 2-3 minutes a side; rest.","Mix the creme fraiche with the horseradish.","Toast the low-carb bread.","Spread with horseradish cream, top with shallots, sliced steak and rocket."],
-  swaps:["Swap fillet for sirloin to save money.","Use Greek yogurt instead of creme fraiche.","Pile onto rocket alone (no bread) to go lower still."]},
- {id:"l6",cat:"lunch",name:"Open-faced tuna melt with cheddar, tomato & crunchy veg",chef:"Gina Homolka",source:"Skinnytaste",url:"https://www.skinnytaste.com/skinny-tuna-melt/",serves:2,kcal:231,protein:28.5,carbs:14.5,carbType:"total",prep:5,cook:5,
-  ing:[{item:"Canned tuna",qty:1,unit:"can",aisle:"Pantry & Dry"},{item:"Carrots",qty:0.25,unit:"cup",aisle:"Produce"},{item:"Celery",qty:0.25,unit:"cup",aisle:"Produce"},{item:"Red onion",qty:1,unit:"tbsp",aisle:"Produce"},{item:"Mayonnaise",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red wine vinegar",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Whole wheat bread",qty:2,unit:"slice",aisle:"Bakery"},{item:"Cheddar",qty:2,unit:"slice",aisle:"Dairy & Chilled"},{item:"Tomato",qty:2,unit:"slice",aisle:"Produce"}],
-  method:["Mix the drained tuna with minced carrot, celery, onion, mayo, vinegar and seasoning.","Lay the bread in an oiled pan over low heat; top each with a cheese slice.","Spoon over the tuna salad and add a tomato slice.","Cook on low until the cheese melts and the bread is toasty."],
-  swaps:["Use cloud bread or a portobello cap for near-zero carbs.","Swap mayo for 0% Greek yogurt.","Use dairy-free cheese."]},
- {id:"l7",cat:"lunch",name:"Light chicken Caesar with creme fraiche dressing & parmesan",chef:"Olive Magazine",source:"Olive Magazine",url:"https://www.olivemagazine.com/recipes/healthy/light-chicken-caesar/",serves:2,kcal:382,protein:30.3,carbs:24.2,carbType:"total",prep:10,cook:20,
-  ing:[{item:"Ciabatta",qty:2,unit:"slice",aisle:"Bakery"},{item:"Olive oil",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Creme fraiche",qty:4,unit:"tbsp",aisle:"Dairy & Chilled"},{item:"Dijon mustard",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Worcestershire sauce",qty:0.5,unit:"tsp",aisle:"Pantry & Dry"},{item:"Garlic",qty:0.5,unit:"clove",aisle:"Produce"},{item:"Parmesan",qty:30,unit:"g",aisle:"Dairy & Chilled"},{item:"Lemon",qty:0.5,unit:"",aisle:"Produce"},{item:"Chicken breast",qty:1,unit:"",aisle:"Meat & Seafood"},{item:"Little gem lettuce",qty:2,unit:"",aisle:"Produce"},{item:"Spring onions",qty:2,unit:"",aisle:"Produce"}],
-  method:["Heat oven to 200C. Toss the ciabatta chunks in oil and salt; bake 10-15 minutes until crunchy.","Mix creme fraiche, mustard, Worcestershire, garlic, grated parmesan and lemon juice; loosen with water.","Toss the torn lettuce with half the dressing and plate up.","Top with sliced cooked chicken, croutons and spring onions.","Drizzle the rest of the dressing and shave over parmesan."],
-  swaps:["Bake parmesan crisps instead of croutons to drop carbs to ~5g.","Use prawns or smoked salmon instead of chicken.","Use 0% Greek yogurt for the dressing."]},
-
- {"id":"l8","cat":"lunch","name":"Basil Chicken & Avocado Salad","chef":"Gina Homolka","source":"Skinnytaste","url":"https://www.skinnytaste.com/chicken-salad-with-avocado/","serves":4,"kcal":255,"protein":21.5,"carbs":10.5,"carbType":"total","prep":15,"cook":0,"ing":[{"item":"Ripe tomatoes, cut into wedges","qty":3,"unit":"large","aisle":"Produce"},{"item":"Rotisserie chicken breast","qty":12,"unit":"oz","aisle":"Meat & Seafood"},{"item":"Avocado, sliced","qty":5,"unit":"oz","aisle":"Produce"},{"item":"Extra virgin olive oil","qty":2,"unit":"tbsp","aisle":"Pantry & Dry"},{"item":"Lemon","qty":1,"unit":"","aisle":"Produce"},{"item":"Small fresh basil leaves","qty":0.5,"unit":"cup","aisle":"Produce"},{"item":"Kosher salt","qty":null,"unit":"","aisle":"Pantry & Dry"},{"item":"Black pepper","qty":null,"unit":"","aisle":"Pantry & Dry"}],"method":["Divide the tomatoes between 4 plates or bowls.","Shred the chicken into large pieces and arrange over the tomatoes with the avocado.","Drizzle with olive oil, squeeze over the lemon, and season with salt and pepper.","Top with the fresh basil and serve."],"swaps":["No sweetener required; naturally low-carb.","Swap basil for peppery arugula if preferred; cut avocado just before serving."]},
-
- {"id":"l9","cat":"lunch","name":"Classic Cobb Salad","chef":"Lisa Bryan","source":"Downshiftology","url":"https://downshiftology.com/recipes/cobb-salad/","serves":2,"kcal":531,"protein":31,"carbs":18,"carbType":"total","prep":10,"cook":20,"ing":[{"item":"Romaine or mixed greens, chopped","qty":6,"unit":"cups","aisle":"Produce"},{"item":"Chicken breast, cooked & diced","qty":2,"unit":"small","aisle":"Meat & Seafood"},{"item":"Bacon, cooked & crumbled","qty":4,"unit":"slices","aisle":"Meat & Seafood"},{"item":"Hard-boiled eggs, sliced","qty":2,"unit":"large","aisle":"Dairy & Chilled"},{"item":"Cherry tomatoes, halved","qty":1,"unit":"cup","aisle":"Produce"},{"item":"Avocado, diced","qty":1,"unit":"","aisle":"Produce"},{"item":"Blue cheese, crumbled","qty":0.5,"unit":"cup","aisle":"Dairy & Chilled"},{"item":"Extra virgin olive oil","qty":0.25,"unit":"cup","aisle":"Pantry & Dry"},{"item":"Red wine vinegar","qty":2,"unit":"tbsp","aisle":"Pantry & Dry"},{"item":"Dijon mustard","qty":1,"unit":"tsp","aisle":"Pantry & Dry"},{"item":"Garlic clove, minced","qty":1,"unit":"","aisle":"Produce"},{"item":"Salt & pepper","qty":null,"unit":"","aisle":"Pantry & Dry"}],"method":["Whisk the olive oil, red wine vinegar, Dijon, garlic, salt and pepper into a vinaigrette.","Arrange the greens on a platter or in bowls.","Top in neat rows with chicken, bacon, egg, tomatoes, avocado and blue cheese.","Drizzle with the vinaigrette just before serving."],"swaps":["Vinaigrette contains no sweetener - compliant as written.","App caps the portion at 600 kcal; reduce blue cheese to trim calories if desired."]},
-
- {id:"d1",cat:"dinner",name:"Hearty keto cottage pie with buttery cauliflower & cheddar mash",chef:"Katrin Nurnberger",source:"Sugar Free Londoner",url:"https://sugarfreelondoner.com/keto-cottage-pie/",serves:4,kcal:599,protein:35.4,carbs:13.9,carbType:"total",prep:30,cook:20,
-  ing:[{item:"Cauliflower",qty:700,unit:"g",aisle:"Produce"},{item:"Butter",qty:30,unit:"g",aisle:"Dairy & Chilled"},{item:"Cream cheese",qty:60,unit:"g",aisle:"Dairy & Chilled"},{item:"Olive oil",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Carrot",qty:60,unit:"g",aisle:"Produce"},{item:"Celery",qty:80,unit:"g",aisle:"Produce"},{item:"Onion",qty:70,unit:"g",aisle:"Produce"},{item:"Rosemary",qty:1,unit:"tbsp",aisle:"Produce"},{item:"Thyme",qty:1.5,unit:"tbsp",aisle:"Produce"},{item:"Bay leaves",qty:2,unit:"",aisle:"Pantry & Dry"},{item:"Garlic",qty:3,unit:"clove",aisle:"Produce"},{item:"Beef mince",qty:700,unit:"g",aisle:"Meat & Seafood"},{item:"Red wine",qty:120,unit:"ml",aisle:"Other"},{item:"Tomato puree",qty:45,unit:"g",aisle:"Pantry & Dry"},{item:"Soy sauce",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Beef stock",qty:240,unit:"ml",aisle:"Pantry & Dry"}],
-  method:["Boil the cauliflower until very tender, drain and dry; blend with butter and cream cheese until silky. Season.","Soften carrot, celery, onion and herbs in oil for 3 minutes, then add garlic.","Brown the beef mince, then add red wine, tomato puree and soy; reduce 2 minutes.","Add the stock and simmer 10 minutes until thick.","Top with the cauliflower mash, fork the surface and bake at 190C for 20-25 minutes until golden."],
-  swaps:["Use lamb mince for a shepherd's pie.","Use grated cheddar in the mash instead of cream cheese.","Swap soy for Worcestershire (not gluten-free)."]},
- {id:"d2",cat:"dinner",name:"Lemon & herb baked chicken thighs with parmesan cauliflower mash",chef:"Craig Clarke",source:"Ruled Me",url:"https://www.ruled.me/keto-lemon-chicken-with-cauliflower-mash/",serves:6,kcal:683,protein:26.3,carbs:3.9,carbType:"net",prep:130,cook:40,
-  ing:[{item:"Chicken thighs",qty:900,unit:"g",aisle:"Meat & Seafood"},{item:"Olive oil",qty:4,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"},{item:"Oregano",qty:3,unit:"tbsp",aisle:"Produce"},{item:"Thyme",qty:2,unit:"tsp",aisle:"Produce"},{item:"Garlic",qty:3,unit:"clove",aisle:"Produce"},{item:"Cauliflower",qty:450,unit:"g",aisle:"Produce"},{item:"Parmesan",qty:85,unit:"g",aisle:"Dairy & Chilled"},{item:"Butter",qty:115,unit:"g",aisle:"Dairy & Chilled"}],
-  method:["Whisk oil, lemon juice, oregano, thyme, garlic, salt and pepper; coat the thighs and marinate 2+ hours.","Heat oven to 200C; bake the thighs skin-up 30-35 minutes until golden and 74C inside.","Boil the cauliflower until tender; drain and steam-dry.","Blitz the cauliflower with parmesan, melted butter and a little lemon until smooth; season.","Serve the thighs on the mash with lemon wedges."],
-  swaps:["Use boneless skinless thighs to cut fat.","Use nutritional yeast for a dairy-free mash.","Swap chicken for white fish, baking 15 minutes."]},
- {id:"d3",cat:"dinner",name:"Pan-seared salmon with lemon caper salsa & rocket",chef:"Olive Magazine",source:"Olive Magazine",url:"https://www.olivemagazine.com/recipes/fish-and-seafood/salmon-with-lemon-caper-salsa/",serves:1,kcal:400,protein:30.7,carbs:0.4,carbType:"total",prep:5,cook:10,
-  ing:[{item:"Salmon fillet",qty:1,unit:"",aisle:"Meat & Seafood"},{item:"Olive oil",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"},{item:"Capers",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Parsley",qty:1,unit:"tbsp",aisle:"Produce"},{item:"Rocket",qty:40,unit:"g",aisle:"Produce"}],
-  method:["Oil the salmon skin and place skin-down in a cold pan; season.","Set over medium heat until the skin crisps, cover and cook 4 minutes, then uncover until very crisp.","Mix lemon zest, chopped capers and parsley with a little oil and lemon juice.","Dress the rocket with the rest of the lemon.","Plate the rocket, top with salmon and spoon over the caper salsa."],
-  swaps:["Use sea bass or trout for a lighter option.","Use chopped green olives instead of capers.","Use lemon-infused oil for extra citrus."]},
- {id:"d4",cat:"dinner",name:"Mediterranean baked cod with feta, olives & tomatoes over couscous",chef:"Dannii Martin",source:"Hungry Healthy Happy",url:"https://hungryhealthyhappy.com/mediterranean-cod-bake/",serves:4,kcal:172,protein:16,carbs:15,carbType:"total",prep:5,cook:25,
-  ing:[{item:"Cod fillets",qty:260,unit:"g",aisle:"Meat & Seafood"},{item:"Olive oil",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red onion",qty:1,unit:"",aisle:"Produce"},{item:"Garlic",qty:2,unit:"clove",aisle:"Produce"},{item:"Red pepper",qty:1,unit:"",aisle:"Produce"},{item:"Yellow pepper",qty:1,unit:"",aisle:"Produce"},{item:"Canned tomatoes",qty:400,unit:"g",aisle:"Pantry & Dry"},{item:"Tomato puree",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Lemon",qty:0.5,unit:"",aisle:"Produce"},{item:"Cherry tomatoes",qty:8,unit:"",aisle:"Produce"},{item:"Parsley",qty:15,unit:"g",aisle:"Produce"},{item:"Basil",qty:15,unit:"g",aisle:"Produce"},{item:"Black olives",qty:25,unit:"g",aisle:"Pantry & Dry"},{item:"Feta",qty:40,unit:"g",aisle:"Dairy & Chilled"},{item:"Couscous",qty:200,unit:"g",aisle:"Pantry & Dry"}],
-  method:["Heat oven to 200C. Soften onion, garlic and peppers in oil for 2 minutes.","Add the tomatoes, puree, lemon juice and cherry tomatoes; cook 3 minutes, stir in the herbs and season.","Pour the sauce into a dish, nestle in the cod and scatter the olives; bake 20 minutes.","Prepare the couscous with boiling stock, cover and fluff.","Crumble feta over the cod and serve on the couscous."],
-  swaps:["Swap cod for haddock, salmon or prawns.","Use cauliflower couscous to cut carbs.","Use cheddar instead of feta for a meltier top."]},
- {id:"d5",cat:"dinner",name:"Easy tikka-spiced chicken curry with fluffy basmati",chef:"Esther Clark",source:"BBC Good Food ME",url:"https://www.bbcgoodfoodme.com/recipes/easy-chicken-curry/",serves:4,kcal:354,protein:24,carbs:10,carbType:"total",prep:5,cook:45,
-  ing:[{item:"Sunflower oil",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Onion",qty:1,unit:"",aisle:"Produce"},{item:"Garlic",qty:2,unit:"clove",aisle:"Produce"},{item:"Ginger",qty:1,unit:"thumb",aisle:"Produce"},{item:"Chicken thighs",qty:6,unit:"",aisle:"Meat & Seafood"},{item:"Tikka paste",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Canned tomatoes",qty:400,unit:"g",aisle:"Pantry & Dry"},{item:"Greek yogurt",qty:100,unit:"g",aisle:"Dairy & Chilled"},{item:"Coriander",qty:1,unit:"bunch",aisle:"Produce"},{item:"Ground almonds",qty:50,unit:"g",aisle:"Pantry & Dry"},{item:"Basmati rice",qty:300,unit:"g",aisle:"Pantry & Dry"}],
-  method:["Fry the sliced onion with salt for 8-10 minutes until golden, then add garlic and ginger for a minute.","Add the diced chicken and colour for 5 minutes.","Stir in the tikka paste, then the tomatoes and 250ml water.","Simmer uncovered 25-30 minutes until rich.","Stir in the yogurt, coriander and ground almonds; serve with basmati."],
-  swaps:["Use coconut yogurt for dairy-free.","Serve with cauliflower rice to cut carbs.","Use chickpeas and spinach for a veggie curry."]},
- {id:"d6",cat:"dinner",name:"Pan-seared fillet steak with fresh chimichurri & rocket",chef:"Olive Magazine",source:"Olive Magazine",url:"https://www.olivemagazine.com/recipes/meat-and-poultry/steak-with-chimichurri/",serves:2,kcal:420,protein:33.4,carbs:5.4,carbType:"total",prep:10,cook:5,
-  ing:[{item:"Fillet steak",qty:2,unit:"",aisle:"Meat & Seafood"},{item:"Olive oil",qty:2,unit:"tsp",aisle:"Pantry & Dry"},{item:"Paprika",qty:2,unit:"tsp",aisle:"Pantry & Dry"},{item:"Ground cumin",qty:1,unit:"tsp",aisle:"Pantry & Dry"},{item:"Garlic",qty:2,unit:"clove",aisle:"Produce"},{item:"Red onion",qty:0.5,unit:"",aisle:"Produce"},{item:"Red wine vinegar",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Coriander",qty:1,unit:"bunch",aisle:"Produce"},{item:"Extra virgin olive oil",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Rocket",qty:60,unit:"g",aisle:"Produce"}],
-  method:["Mix paprika, cumin, garlic, red onion, vinegar and coriander with enough oil to make a spoonable chimichurri; season.","Heat a griddle until very hot; oil and season the steaks.","Cook 2 minutes a side for rare, more to taste; rest 2-3 minutes.","Dress the rocket with a little oil.","Plate the rocket and steak, spoon over the chimichurri."],
-  swaps:["Use sirloin or rump to save money.","Use parsley instead of coriander.","Use an indoor griddle pan if no barbecue."]},
- {id:"d7",cat:"dinner",name:"Turkey & courgette meatballs in tomato sauce with red lentil pasta",chef:"Gastric Sleeve Recipes",source:"Gastric Sleeve Recipes",url:"https://www.gastricsleeverecipes.com/turkey-meatballs-with-tomato-lentil-pasta",serves:3,kcal:240,protein:20,carbs:18,carbType:"total",prep:10,cook:25,
-  ing:[{item:"Turkey mince",qty:225,unit:"g",aisle:"Meat & Seafood"},{item:"Courgette",qty:1,unit:"",aisle:"Produce"},{item:"Onion",qty:20,unit:"g",aisle:"Produce"},{item:"Parsley",qty:null,unit:"",aisle:"Produce"},{item:"Egg white",qty:1,unit:"",aisle:"Dairy & Chilled"},{item:"Panko breadcrumbs",qty:11,unit:"g",aisle:"Pantry & Dry"},{item:"Garlic powder",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Dried oregano",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Olive oil",qty:0.5,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red lentil pasta",qty:45,unit:"g",aisle:"Pantry & Dry"},{item:"Garlic",qty:1,unit:"clove",aisle:"Produce"},{item:"Crushed tomatoes",qty:182,unit:"g",aisle:"Pantry & Dry"},{item:"Dried basil",qty:null,unit:"",aisle:"Pantry & Dry"}],
-  method:["Cook the red lentil pasta and set aside.","Mix turkey, grated and squeezed courgette, onion, parsley, egg white, breadcrumbs, garlic powder and oregano; roll into 15 meatballs.","Brown the meatballs in oil for 13-15 minutes until cooked through.","In the same pan cook the minced garlic, add crushed tomatoes and basil, then return the meatballs.","Spoon over the pasta and finish with basil and parmesan."],
-  swaps:["Use ground almonds instead of breadcrumbs for gluten-free.","Use spiralised courgette instead of pasta for very low carb.","Use chicken mince for a change."]},
- {id:"d8",cat:"dinner",name:"Greek-style chicken traybake with feta, olives & tomatoes",chef:"Janine Ratcliffe",source:"Olive Magazine (adapted, lower-carb)",url:"https://www.olivemagazine.com/recipes/family/mediterranean-chicken-traybake/",serves:4,kcal:480,protein:33.1,carbs:20,carbType:"total",prep:10,cook:55,
-  ing:[{item:"Cauliflower",qty:500,unit:"g",aisle:"Produce"},{item:"Courgette",qty:250,unit:"g",aisle:"Produce"},{item:"Olive oil",qty:3,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Red onion",qty:1,unit:"",aisle:"Produce"},{item:"Garlic",qty:1,unit:"bulb",aisle:"Produce"},{item:"Lemon",qty:1,unit:"",aisle:"Produce"},{item:"Chicken thighs",qty:8,unit:"",aisle:"Meat & Seafood"},{item:"Baby plum tomatoes",qty:12,unit:"",aisle:"Produce"},{item:"White wine",qty:125,unit:"ml",aisle:"Other"},{item:"Mixed olives",qty:80,unit:"g",aisle:"Pantry & Dry"},{item:"Feta",qty:100,unit:"g",aisle:"Dairy & Chilled"},{item:"Oregano",qty:1,unit:"handful",aisle:"Produce"}],
-  method:["Heat oven to 200C. Toss the cauliflower and courgette chunks in oil, season and roast 15 minutes.","Add onion wedges, garlic cloves, lemon wedges and chicken thighs; roast another 20 minutes.","Turn up to 220C, add tomatoes and olives and pour in the wine; roast a final 20 minutes.","Crumble over the feta and scatter the oregano.","Serve straight from the tray."],
-  swaps:["Add aubergine to the veg mix for variety.","Use drumsticks instead of thighs to save money.","Use stock and lemon instead of wine."]},
-
- {"id":"d9","cat":"dinner","name":"Garlic Butter Grilled Shrimp with Arugula Side Salad","chef":"Gina Homolka","source":"Skinnytaste (shrimp); side salad added by Galley","url":"https://www.skinnytaste.com/grilled-shrimp/","serves":4,"kcal":306,"protein":38,"carbs":7,"carbType":"total","prep":15,"cook":10,"ing":[{"item":"Jumbo shrimp, peeled & deveined, tails on","qty":1.5,"unit":"lbs","aisle":"Meat & Seafood"},{"item":"Salted butter","qty":2,"unit":"tbsp","aisle":"Dairy & Chilled"},{"item":"Garlic clove, grated","qty":1,"unit":"large","aisle":"Produce"},{"item":"Sweet paprika","qty":0.25,"unit":"tsp","aisle":"Pantry & Dry"},{"item":"Lemon, in wedges","qty":1,"unit":"","aisle":"Produce"},{"item":"Fresh parsley, chopped","qty":null,"unit":"","aisle":"Produce"},{"item":"Kosher salt & black pepper","qty":null,"unit":"","aisle":"Pantry & Dry"},{"item":"Baby arugula (side salad)","qty":4,"unit":"cups","aisle":"Produce"},{"item":"Cherry tomatoes, halved (side salad)","qty":1,"unit":"cup","aisle":"Produce"},{"item":"Cucumber, sliced (side salad)","qty":1,"unit":"cup","aisle":"Produce"},{"item":"Extra virgin olive oil (side salad)","qty":2,"unit":"tbsp","aisle":"Pantry & Dry"},{"item":"Lemon juice (side salad)","qty":1,"unit":"tbsp","aisle":"Produce"},{"item":"Parmesan, shaved (side salad)","qty":0.25,"unit":"cup","aisle":"Dairy & Chilled"}],"method":["Soak wooden skewers 20 min. Season shrimp with salt and pepper; thread onto skewers.","Melt butter over medium-low heat, add garlic until fragrant, then stir in paprika and remove from heat.","Grill shrimp over medium heat 2-3 min per side until opaque; brush with the garlic butter.","Toss arugula, tomatoes and cucumber with olive oil, lemon juice, salt and pepper; top with shaved parmesan.","Garnish shrimp with parsley and serve with lemon wedges alongside the salad."],"swaps":["No sweetener required.","Macros recomputed to include the side salad: shrimp 202 kcal/3 g/34.5 g + salad ~104 kcal/4 g/3.7 g per portion = ~306 kcal/7 g/38 g.","Use dairy-free butter to make it dairy-free; omit parmesan to cut a little fat."]},
-
- {"id":"d10","cat":"dinner","name":"Zucchini Lasagna","chef":"Gina Homolka","source":"Skinnytaste","url":"https://www.skinnytaste.com/zucchini-lasagna/","serves":8,"kcal":275,"protein":26,"carbs":13,"carbType":"total","prep":45,"cook":90,"ing":[{"item":"93% lean ground beef","qty":1,"unit":"lb","aisle":"Meat & Seafood"},{"item":"Kosher salt","qty":1.25,"unit":"tsp","aisle":"Pantry & Dry"},{"item":"Olive oil","qty":1,"unit":"tsp","aisle":"Pantry & Dry"},{"item":"Onion, chopped","qty":0.5,"unit":"large","aisle":"Produce"},{"item":"Garlic cloves, minced","qty":3,"unit":"","aisle":"Produce"},{"item":"Crushed tomatoes","qty":28,"unit":"oz can","aisle":"Pantry & Dry"},{"item":"Fresh basil, chopped","qty":2,"unit":"tbsp","aisle":"Produce"},{"item":"Black pepper","qty":null,"unit":"","aisle":"Pantry & Dry"},{"item":"Zucchini, sliced thin","qty":3,"unit":"medium (8 oz each)","aisle":"Produce"},{"item":"Part-skim ricotta","qty":1.5,"unit":"cups","aisle":"Dairy & Chilled"},{"item":"Parmigiano Reggiano","qty":0.25,"unit":"cup","aisle":"Dairy & Chilled"},{"item":"Large egg","qty":1,"unit":"","aisle":"Dairy & Chilled"},{"item":"Part-skim mozzarella, shredded","qty":16,"unit":"oz (4 cups)","aisle":"Dairy & Chilled"}],"method":["Brown the beef with salt, then drain. Saute garlic and onion in olive oil, return beef, add tomatoes and basil; simmer covered 30-40 min (keep the sauce thick).","Slice zucchini thin, lightly salt, rest 10 min, then blot dry. Grill 2-3 min per side and rest on paper towels.","Mix ricotta, parmesan and egg. Heat oven to 375F (190C).","Layer sauce, zucchini, ricotta mix and mozzarella in a 9x12 dish; repeat, finishing with zucchini and sauce.","Cover and bake 30 min; uncover and bake 20 min; add remaining mozzarella and bake 10 min until melted. Rest 5-10 min."],"swaps":["No sweetener required.","Salting and grilling the zucchini first prevents a watery lasagna - do not skip it."]},
-
- {id:"s1",cat:"snack",name:"Cinnamon Greek yogurt with fresh strawberries",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://fdc.nal.usda.gov/fdc-app.html#/food-details/170903/nutrients",serves:1,kcal:203,protein:25,carbs:15.6,carbType:"total",prep:3,cook:0,
-  ing:[{item:"Greek yogurt",qty:1,unit:"cup",aisle:"Dairy & Chilled"},{item:"Strawberries",qty:0.5,unit:"cup",aisle:"Produce"},{item:"Cinnamon",qty:null,unit:"",aisle:"Pantry & Dry"}],
-  method:["Spoon yogurt into a bowl.","Hull and halve the strawberries and scatter over.","Dust with cinnamon and serve."],
-  swaps:["Use raspberries for fewer carbs.","Use 0% Greek yogurt to save ~30 kcal."]},
- {id:"s2",cat:"snack",name:"Pickled egg",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://fdc.nal.usda.gov/fdc-app.html#/food-details/2707167/nutrients",serves:1,kcal:77,protein:6.2,carbs:0.6,carbType:"total",prep:1,cook:0,
-  ing:[{item:"Pickled eggs",qty:1,unit:"",aisle:"Dairy & Chilled"}],
-  method:["Lift an egg from the brine.","Halve if you like and serve."],
-  swaps:["Season with smoked paprika or hot sauce.","Use quail eggs for a smaller bite."]},
- {id:"s3",cat:"snack",name:"Carrot sticks with creamy hummus",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://www.nutritionvalue.org/Hummus%2C_commercial_nutritional_value.html",serves:1,kcal:122,protein:3.4,carbs:15.6,carbType:"total",prep:5,cook:0,
-  ing:[{item:"Carrots",qty:2,unit:"",aisle:"Produce"},{item:"Hummus",qty:30,unit:"g",aisle:"Dairy & Chilled"}],
-  method:["Cut the carrots into batons.","Serve alongside a pot of hummus."],
-  swaps:["Use celery sticks to cut carbs further.","Try roasted red pepper hummus."]},
- {id:"s4",cat:"snack",name:"Apple slices with natural peanut butter",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://fns-prod.azureedge.us/sites/default/files/resource-files/100396.pdf",serves:1,kcal:247,protein:7.2,carbs:20.6,carbType:"total",prep:3,cook:0,
-  ing:[{item:"Apple",qty:0.5,unit:"",aisle:"Produce"},{item:"Peanut butter",qty:2,unit:"tbsp",aisle:"Pantry & Dry"}],
-  method:["Core and slice half an apple.","Serve with the peanut butter to dip or spread."],
-  swaps:["Use almond butter for slightly fewer carbs.","Choose a tart Granny Smith to lower the sugar load.","Swap the apple for celery sticks to go very low-carb."]},
- {id:"s5",cat:"snack",name:"Turkey & mozzarella cheese roll-ups",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://fns-prod.azureedge.us/sites/default/files/resource-files/100121.pdf",serves:1,kcal:284,protein:34,carbs:2.2,carbType:"total",prep:5,cook:0,
-  ing:[{item:"Sliced turkey",qty:100,unit:"g",aisle:"Meat & Seafood"},{item:"Cheese sticks",qty:2,unit:"",aisle:"Dairy & Chilled"}],
-  method:["Lay the turkey slices flat.","Place half a cheese stick at one end and roll up.","Secure with a cocktail stick if needed."],
-  swaps:["Use pepper jack for a kick.","Add a smear of mustard inside for flavour with zero carbs."]},
- {id:"s6",cat:"snack",name:"Natural almonds (1 oz)",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://www.nutritionvalue.org/Nuts%2C_almonds_nutritional_value.html",serves:1,kcal:162,protein:5.9,carbs:6.1,carbType:"total",prep:0,cook:0,
-  ing:[{item:"Almonds",qty:28,unit:"g",aisle:"Pantry & Dry"}],
-  method:["Weigh out an ounce (about 23 almonds) and serve."],
-  swaps:["Use walnuts for an omega-3 boost.","Use macadamias for higher fat, lower carb."]},
- {id:"s7",cat:"snack",name:"Crispy pork scratchings",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://tools.myfooddata.com/nutrition-facts/2705902/wt1",serves:1,kcal:152,protein:17.2,carbs:0,carbType:"total",prep:0,cook:0,
-  ing:[{item:"Pork scratchings",qty:1,unit:"bag",aisle:"Pantry & Dry"}],
-  method:["Open and serve."],
-  swaps:["Choose a low-sodium variety.","Try chilli-seasoned, still zero carbs."]},
- {id:"s8",cat:"snack",name:"85% dark chocolate with fresh strawberries",chef:"USDA FoodData Central",source:"USDA FoodData Central",url:"https://tools.myfooddata.com/nutrition-facts/170273/wt1",serves:1,kcal:194,protein:2.7,carbs:18.9,carbType:"total",prep:2,cook:0,
-  ing:[{item:"Dark chocolate",qty:28,unit:"g",aisle:"Pantry & Dry"},{item:"Strawberries",qty:0.5,unit:"cup",aisle:"Produce"}],
-  method:["Break the chocolate into pieces.","Hull and halve the strawberries and serve together."],
-  swaps:["Use 90% chocolate to drop ~2g carbs.","Use raspberries for a sharper contrast."]},
-
- {id:"sa1",cat:"sauce",name:"Chimichurri with coriander, parsley, garlic & green chilli",chef:"BBC Good Food",source:"BBC Good Food ME",url:"https://www.bbcgoodfoodme.com/recipes/chimichurri-sauce/",serves:4,kcal:113,protein:1,carbs:2,carbType:"total",prep:10,cook:0,
-  ing:[{item:"Coriander",qty:1,unit:"pack",aisle:"Produce"},{item:"Parsley",qty:1,unit:"pack",aisle:"Produce"},{item:"Garlic",qty:2,unit:"clove",aisle:"Produce"},{item:"Onion",qty:1,unit:"",aisle:"Produce"},{item:"Green chilli",qty:1,unit:"",aisle:"Produce"},{item:"Olive oil",qty:5,unit:"tbsp",aisle:"Pantry & Dry"},{item:"White wine vinegar",qty:2,unit:"tbsp",aisle:"Pantry & Dry"}],
-  method:["Finely chop the herbs, garlic, onion and chilli.","Combine in a bowl with the oil, vinegar and salt.","Mix well, taste and adjust. Serve or keep a few days."],
-  swaps:["Omit the chilli for a milder sauce.","Use all parsley for a classic Argentine style."]},
- {id:"sa2",cat:"sauce",name:"Classic Greek tzatziki with cucumber, garlic & dill",chef:"Carolina Doriti",source:"delicious. magazine",url:"https://www.deliciousmagazine.co.uk/recipes/tzatziki/",serves:6,kcal:181,protein:3.7,carbs:3.5,carbType:"total",prep:20,cook:0,
-  ing:[{item:"Greek yogurt",qty:400,unit:"g",aisle:"Dairy & Chilled"},{item:"Cucumber",qty:1,unit:"",aisle:"Produce"},{item:"Garlic",qty:3,unit:"clove",aisle:"Produce"},{item:"White wine vinegar",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Olive oil",qty:90,unit:"ml",aisle:"Pantry & Dry"},{item:"Dill",qty:1,unit:"tbsp",aisle:"Produce"}],
-  method:["Grate the cucumber, salt it, rest 10 minutes and squeeze dry.","Mix the yogurt and cucumber with the garlic and vinegar.","Whisk in the oil gradually; season.","Fold in the dill and serve chilled."],
-  swaps:["Use thick coconut yogurt for dairy-free.","Use 3 tbsp oil to cut the fat and calories."]},
- {id:"sa3",cat:"sauce",name:"Classic Dijon mustard vinaigrette",chef:"delicious. magazine",source:"delicious. magazine",url:"https://www.deliciousmagazine.co.uk/recipes/classic-vinaigrette/",serves:8,kcal:69,protein:0.1,carbs:0.4,carbType:"total",prep:5,cook:0,
-  ing:[{item:"Dijon mustard",qty:2,unit:"tsp",aisle:"Pantry & Dry"},{item:"Sugar",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Wine vinegar",qty:2,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Olive oil",qty:7,unit:"tbsp",aisle:"Pantry & Dry"}],
-  method:["Whisk the mustard, sugar and vinegar with seasoning.","Drizzle in the oil while whisking until it emulsifies.","Taste, adjust, and shake before each use."],
-  swaps:["Use wholegrain mustard for more texture.","Use avocado oil for a neutral, stable option."]},
- {id:"sa4",cat:"sauce",name:"Punchy basil & parsley pesto with parmesan, anchovy & capers",chef:"delicious. magazine",source:"delicious. magazine",url:"https://www.deliciousmagazine.co.uk/recipes/punchy-pesto/",serves:6,kcal:122,protein:3,carbs:0.7,carbType:"total",prep:10,cook:0,
-  ing:[{item:"Basil",qty:1,unit:"handful",aisle:"Produce"},{item:"Parsley",qty:1,unit:"handful",aisle:"Produce"},{item:"Parmesan",qty:40,unit:"g",aisle:"Dairy & Chilled"},{item:"Anchovies",qty:2,unit:"",aisle:"Pantry & Dry"},{item:"Capers",qty:1,unit:"tbsp",aisle:"Pantry & Dry"},{item:"Garlic",qty:1,unit:"clove",aisle:"Produce"},{item:"Olive oil",qty:80,unit:"ml",aisle:"Pantry & Dry"},{item:"Lemon",qty:null,unit:"",aisle:"Produce"}],
-  method:["Blitz the herbs, parmesan, anchovy, capers and garlic to a rough paste.","Add salt and the oil and pulse to combine, keeping texture.","Adjust with lemon to taste; keeps a week."],
-  swaps:["Omit anchovies and add nutritional yeast.","Use dairy-free hard cheese or extra pine nuts for dairy-free."]},
- {id:"sa5",cat:"sauce",name:"Classic garlic & parsley herb butter",chef:"BBC Good Food",source:"BBC Good Food ME",url:"https://www.bbcgoodfoodme.com/recipes/garlic-butter/",serves:8,kcal:36,protein:0,carbs:0,carbType:"total",prep:5,cook:0,
-  ing:[{item:"Butter",qty:100,unit:"g",aisle:"Dairy & Chilled"},{item:"Garlic",qty:1,unit:"clove",aisle:"Produce"},{item:"Parsley",qty:2,unit:"tsp",aisle:"Produce"}],
-  method:["Soften the butter to room temperature.","Beat with the crushed garlic and parsley.","Season, roll into a log and chill until firm."],
-  swaps:["Use vegan block butter for dairy-free.","Add lemon zest and chilli flakes for brightness."]},
-
- {id:"de1",cat:"dessert",name:"French-style sugar-free dark chocolate mousse",chef:"Katrin Nurnberger",source:"Sugar Free Londoner",url:"https://sugarfreelondoner.com/low-carb-chocolate-mousse-recipe-sugar-free/",serves:6,kcal:255,protein:9.8,carbs:14.8,carbType:"total",prep:10,cook:0,
-  ing:[{item:"Unsweetened chocolate",qty:170,unit:"g",aisle:"Pantry & Dry"},{item:"Eggs",qty:6,unit:"",aisle:"Dairy & Chilled"},{item:"Allulose",qty:75,unit:"ml",aisle:"Pantry & Dry"}],
-  method:["Melt the chocolate gently, stir in the allulose and cool to lukewarm.","Whisk the egg whites to stiff peaks.","Stir the yolks into the chocolate, then fold in the whites in additions.","Spoon into 6 glasses and chill at least 30 minutes."],
-  swaps:["Already dairy-free; top with whipped coconut cream.","Egg-free: use the mascarpone-mousse variation."]},
- {id:"de2",cat:"dessert",name:"Low-carb vanilla panna cotta with strawberry-rhubarb sauce",chef:"Carolyn Ketchum",source:"Diet Doctor",url:"https://www.dietdoctor.com/recipes/low-carb-vanilla-panna-cotta-with-strawberry-rhubarb-sauce",serves:4,kcal:326,protein:4,carbs:4,carbType:"net",prep:15,cook:10,
-  ing:[{item:"Double cream",qty:350,unit:"ml",aisle:"Dairy & Chilled"},{item:"Almond milk",qty:120,unit:"ml",aisle:"Dairy & Chilled"},{item:"Gelatin",qty:6,unit:"g",aisle:"Pantry & Dry"},{item:"Erythritol/monk-fruit",qty:45,unit:"g",aisle:"Pantry & Dry"},{item:"Vanilla extract",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Rhubarb",qty:140,unit:"g",aisle:"Produce"},{item:"Strawberries",qty:45,unit:"g",aisle:"Produce"}],
-  method:["Bloom the gelatin in the cream and almond milk, then heat until it just simmers and dissolves.","Whisk in the sweetener and vanilla; divide between ramekins and chill 3 hours.","Simmer rhubarb and strawberries with sweetener and a splash of water until soft; cool.","Turn out the panna cottas and spoon over the sauce."],
-  swaps:["Dairy-free: use full-fat coconut cream throughout.","Use raspberries or blueberries instead of rhubarb."]},
- {id:"de3",cat:"dessert",name:"Sugar-free lemon posset (3-ingredient)",chef:"Katrin Nurnberger",source:"Sugar Free Londoner",url:"https://sugarfreelondoner.com/sugar-free-lemon-posset/",serves:6,kcal:247,protein:1.3,carbs:2.6,carbType:"total",prep:5,cook:5,
-  ing:[{item:"Double cream",qty:400,unit:"ml",aisle:"Dairy & Chilled"},{item:"Lemons",qty:2,unit:"",aisle:"Produce"},{item:"Allulose",qty:100,unit:"g",aisle:"Pantry & Dry"}],
-  method:["Zest and juice the lemons.","Heat the cream and allulose gently until dissolved, then bubble 2-3 minutes.","Off the heat, stir in the lemon juice and zest.","Pour into 6 cups and chill at least 3 hours."],
-  swaps:["Dairy-free: use full-fat tinned coconut cream.","Use lime instead of lemon."]},
- {id:"de4",cat:"dessert",name:"Keto Eton mess with erythritol meringue & strawberries",chef:"Sahil Makhija",source:"Headbanger's Kitchen",url:"https://headbangerskitchen.com/keto-eton-mess/",serves:4,kcal:146,protein:3,carbs:3,carbType:"total",prep:5,cook:35,
-  ing:[{item:"Double cream",qty:150,unit:"ml",aisle:"Dairy & Chilled"},{item:"Strawberries",qty:100,unit:"g",aisle:"Produce"},{item:"Egg whites",qty:2,unit:"",aisle:"Dairy & Chilled"},{item:"Vanilla extract",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Cream of tartar",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Erythritol/monk-fruit",qty:null,unit:"",aisle:"Pantry & Dry"}],
-  method:["Heat oven to 120C. Whisk egg whites with cream of tartar to soft peaks.","Add vanilla and powdered sweetener; whisk to firm peaks. Bake the meringue 30-35 minutes; cool.","Whip the cream with a little sweetener and vanilla.","Fold the strawberries and broken meringue through the cream and serve."],
-  swaps:["Use raspberries or mixed berries.","Add a little cream cheese to stabilise the cream."]},
- {id:"de5",cat:"dessert",name:"Keto creme brulee with caramelised erythritol top",chef:"Katrin Nurnberger",source:"Sugar Free Londoner",url:"https://sugarfreelondoner.com/keto-creme-brulee/",serves:5,kcal:376,protein:6.2,carbs:7,carbType:"total",prep:20,cook:40,
-  ing:[{item:"Double cream",qty:500,unit:"ml",aisle:"Dairy & Chilled"},{item:"Egg yolks",qty:5,unit:"",aisle:"Dairy & Chilled"},{item:"Erythritol/monk-fruit",qty:40,unit:"g",aisle:"Pantry & Dry"},{item:"Vanilla pod",qty:1,unit:"",aisle:"Pantry & Dry"},{item:"Golden erythritol",qty:30,unit:"ml",aisle:"Pantry & Dry"}],
-  method:["Heat oven to 160C. Warm the cream with the split vanilla pod until just simmering; cool 15 minutes.","Beat the yolks and powdered sweetener until pale.","Whisk in the warm cream, discard the pod, and pour into 5 ramekins in a water bath.","Bake 40 minutes until just set with a slight wobble; chill 2 hours.","Sprinkle with golden erythritol and torch until it sets."],
-  swaps:["Dairy-free: use coconut cream throughout.","Add a teaspoon of brandy for an adult version."]},
- {id:"de6",cat:"dessert",name:"Classic low-carb baked cheesecake with almond crust",chef:"Kristie Sullivan, PhD",source:"Diet Doctor",url:"https://www.dietdoctor.com/recipes/classic-low-carb-baked-cheesecake",serves:12,kcal:385,protein:9,carbs:6,carbType:"net",prep:20,cook:75,
-  ing:[{item:"Almond flour",qty:170,unit:"g",aisle:"Pantry & Dry"},{item:"Erythritol/monk-fruit",qty:140,unit:"g",aisle:"Pantry & Dry"},{item:"Butter",qty:45,unit:"ml",aisle:"Dairy & Chilled"},{item:"Cream cheese",qty:650,unit:"g",aisle:"Dairy & Chilled"},{item:"Sour cream",qty:380,unit:"ml",aisle:"Dairy & Chilled"},{item:"Vanilla extract",qty:null,unit:"",aisle:"Pantry & Dry"},{item:"Lemon",qty:null,unit:"",aisle:"Produce"},{item:"Eggs",qty:3,unit:"",aisle:"Dairy & Chilled"}],
-  method:["Heat oven to 160C. Mix almond flour, some sweetener and melted butter; press into a lined tin and par-bake 6-8 minutes.","Beat the cream cheese until fluffy, beat in the sweetener, then the sour cream, vanilla and lemon.","Add the eggs one at a time, mixing gently.","Pour over the crust and bake 60-70 minutes until barely set.","Cool, then chill overnight; top with sweetened sour cream to serve."],
-  swaps:["Nut-free: use sunflower seed flour for the base.","Skip the topping and serve with fresh berries."]}
+  {
+    "id": "b1",
+    "cat": "breakfast",
+    "name": "Shakshuka with crumbled feta â€” spiced tomato & pepper baked eggs",
+    "chef": "Yumna Jawad",
+    "source": "Feel Good Foodie",
+    "url": "https://feelgoodfoodie.net/recipe/shakshuka-with-feta/",
+    "serves": 5,
+    "kcal": 163,
+    "protein": 9,
+    "carbs": 9,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 42,
+    "ing": [
+      {
+        "item": "Olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Onion",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Red pepper",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic",
+        "qty": 2,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Canned tomatoes",
+        "qty": 2,
+        "unit": "can",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Ground cumin",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Paprika",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Ground coriander",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Eggs",
+        "qty": 5,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Feta",
+        "qty": 120,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Fresh coriander",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Heat the oven to 190C. Soften the sliced onion and pepper in olive oil over medium heat for about 15 minutes until starting to caramelise, then add garlic for a minute more.",
+      "Add the tomatoes, cumin, paprika and ground coriander; season and simmer 10-15 minutes until thick.",
+      "Stir in the feta, then make shallow nests in the sauce.",
+      "Crack an egg into each nest, season, and bake 8-12 minutes until the whites are just set.",
+      "Scatter with fresh coriander and serve from the pan."
+    ],
+    "swaps": [
+      "Dairy-free: omit feta and add a little extra salt.",
+      "Lower-carb: halve the tomatoes and add sliced courgette.",
+      "Extra protein: stir in a drained tin of chickpeas before baking."
+    ]
+  },
+  {
+    "id": "b2",
+    "cat": "breakfast",
+    "name": "Silky smoked salmon & chive scrambled eggs",
+    "chef": "Amy Nash",
+    "source": "House of Nash Eats",
+    "url": "https://houseofnasheats.com/smoked-salmon-scrambled-eggs/",
+    "serves": 2,
+    "kcal": 218,
+    "protein": 17,
+    "carbs": 1,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 5,
+    "ing": [
+      {
+        "item": "Butter",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Eggs",
+        "qty": 4,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Milk",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Smoked salmon",
+        "qty": 60,
+        "unit": "g",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Chives",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Melt butter in a non-stick pan over medium heat.",
+      "Whisk eggs with milk; season with pepper (go easy on salt).",
+      "Cook slowly, stirring every 15 seconds, until soft curds form but eggs aren't set.",
+      "Fold in the smoked salmon and cook until just set but still glossy.",
+      "Off the heat, scatter with chives and serve."
+    ],
+    "swaps": [
+      "Dairy-free: use olive oil and oat cream.",
+      "Budget: swap salmon for hot-smoked trout or tinned wild salmon.",
+      "Higher-protein: add an extra egg and more salmon."
+    ]
+  },
+  {
+    "id": "b3",
+    "cat": "breakfast",
+    "name": "Vanilla chia pudding with berries",
+    "chef": "Minimalist Baker",
+    "source": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/how-to-make-chia-pudding/",
+    "serves": 4,
+    "kcal": 164,
+    "protein": 3.3,
+    "carbs": 5.5,
+    "carbType": "net",
+    "prep": 5,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Unsweetened almond milk",
+        "qty": 1.5,
+        "unit": "cup",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Chia seeds",
+        "qty": 0.5,
+        "unit": "cup",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Erythritol/monk-fruit syrup",
+        "qty": 1.5,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Vanilla extract",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Mixed berries",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Whisk the almond milk, chia seeds, sweetener and vanilla together in a bowl until well combined.",
+      "Cover and chill overnight (at least 6 hours) until thick and creamy.",
+      "If too thin, stir in a little more chia and chill another hour.",
+      "Spoon into bowls and top with fresh berries; keeps up to 5 days."
+    ],
+    "swaps": [
+      "Use monk-fruit or erythritol syrup (not stevia) to keep net carbs ~2.5g.",
+      "Full-fat coconut milk for a richer pudding; almond milk for the lightest.",
+      "Stir in a tbsp of Greek yogurt or a scoop of vanilla protein per serving to lift the protein."
+    ]
+  },
+  {
+    "id": "b4",
+    "cat": "breakfast",
+    "name": "Mini spinach, bacon & Gruyere frittata muffins",
+    "chef": "Lisa",
+    "source": "Lisa's Dinnertime Dish",
+    "url": "https://lisasdinnertimedish.com/mini-bacon-gruyere-spinach-frittatas/",
+    "serves": 6,
+    "kcal": 198,
+    "protein": 15,
+    "carbs": 2,
+    "carbType": "total",
+    "prep": 15,
+    "cook": 18,
+    "ing": [
+      {
+        "item": "Eggs",
+        "qty": 6,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Milk",
+        "qty": 80,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Bacon",
+        "qty": 4,
+        "unit": "rasher",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Spinach",
+        "qty": 90,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Gruyere",
+        "qty": 85,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Heat oven to 175C. Whisk eggs, milk, salt and pepper.",
+      "Crisp the diced bacon, remove, then wilt the spinach and garlic in the fat.",
+      "Grease a 12-cup muffin tin; divide bacon, spinach and Gruyere between the cups.",
+      "Pour in the egg mix to two-thirds full and bake 15-18 minutes until set."
+    ],
+    "swaps": [
+      "Lower-fat: use smoked turkey rashers and a mature cheddar.",
+      "Vegetarian: omit bacon, add sun-dried tomatoes.",
+      "Already gluten-free â€” check your bacon."
+    ]
+  },
+  {
+    "id": "b5",
+    "cat": "breakfast",
+    "name": "Greek yogurt bowl with strawberries & cinnamon",
+    "chef": "Gitta Grether-Sweeney",
+    "source": "Gitta's Kitchen (adapted, lower-carb)",
+    "url": "https://www.gittaskitchen.com/berry-and-greek-yogurt-parfait/",
+    "serves": 1,
+    "kcal": 120,
+    "protein": 13,
+    "carbs": 16,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Greek yogurt",
+        "qty": 120,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Strawberries",
+        "qty": 1,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cinnamon",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Hull and slice the strawberries.",
+      "Spoon the yogurt into a bowl and pile on the strawberries.",
+      "Dust with cinnamon and serve."
+    ],
+    "swaps": [
+      "Add a few raspberries or blueberries for variety.",
+      "Higher-protein: stir in a scoop of vanilla protein or extra yogurt.",
+      "Dairy-free: use thick coconut yogurt."
+    ]
+  },
+  {
+    "id": "b6",
+    "cat": "breakfast",
+    "name": "Low-carb toast with cottage cheese & sliced tomatoes",
+    "chef": "Ashley Petrie, RDN",
+    "source": "Everyday Homemade (adapted, low-carb bread)",
+    "url": "https://enwnutrition.com/sourdough-cottage-cheese-toast/",
+    "serves": 1,
+    "kcal": 271,
+    "protein": 26.3,
+    "carbs": 15,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Low-carb bread",
+        "qty": 2,
+        "unit": "slice",
+        "aisle": "Bakery"
+      },
+      {
+        "item": "Cottage cheese",
+        "qty": 110,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Sea salt",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Basil",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Toast the low-carb bread and cool for a minute.",
+      "Spread over the cottage cheese.",
+      "Top with sliced tomatoes and season with salt and pepper.",
+      "Scatter with basil and eat while crisp."
+    ],
+    "swaps": [
+      "Lactose-free: use lactose-free cottage cheese.",
+      "Add a smear of Dijon and a few capers for a sharper hit.",
+      "Top with chilli flakes or everything-bagel seasoning."
+    ]
+  },
+  {
+    "id": "b7",
+    "cat": "breakfast",
+    "name": "Keto Cream Cheese Pancakes",
+    "chef": "Katrin Nürnberger",
+    "source": "Sugar Free Londoner",
+    "url": "https://sugarfreelondoner.com/almond-cream-cheese-pancakes/",
+    "serves": 4,
+    "kcal": 203,
+    "protein": 15.9,
+    "carbs": 3.3,
+    "carbType": "total",
+    "prep": 2,
+    "cook": 10,
+    "ing": [
+      {
+        "item": "Almond flour (super-fine)",
+        "qty": 60,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Full-fat cream cheese",
+        "qty": 125,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Eggs",
+        "qty": 4,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Granulated erythritol-monk fruit sweetener",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Ground cinnamon",
+        "qty": 0.5,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Butter, for frying",
+        "qty": null,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Blend the eggs and cream cheese until fluffy.",
+      "Add the almond flour, sweetener and cinnamon; blend to a smooth batter.",
+      "Fry in melted butter over medium heat, 2-3 min, two small (10-12 cm) pancakes at a time.",
+      "Flip once bubbles form in the centre and the edges set; cook 1-2 min more until set."
+    ],
+    "swaps": [
+      "Sweetener is erythritol-monk fruit (never sugar/honey/stevia).",
+      "Serve with raspberries or Greek yogurt rather than syrup (2.3 g net carbs)."
+    ]
+  },
+  {
+    "id": "b8",
+    "cat": "breakfast",
+    "name": "Keto Chocolate Chaffles",
+    "chef": "Katrin Nürnberger",
+    "source": "Sugar Free Londoner",
+    "url": "https://sugarfreelondoner.com/keto-chocolate-chaffle-recipe/",
+    "serves": 3,
+    "kcal": 129,
+    "protein": 10.1,
+    "carbs": 4.4,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 9,
+    "ing": [
+      {
+        "item": "Large egg",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Shredded mozzarella",
+        "qty": 57,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Cacao or unsweetened cocoa powder",
+        "qty": 10,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Almond flour",
+        "qty": 18,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Baking powder",
+        "qty": 0.5,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Powdered erythritol/monk fruit/allulose sweetener",
+        "qty": 1.5,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Vanilla extract (sugar-free)",
+        "qty": 0.25,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Add all ingredients to a small bowl and blitz with an immersion blender until smooth.",
+      "Heat a mini waffle maker and brush lightly with oil.",
+      "Add a third of the batter, spread, and cook ~3 min until crisp.",
+      "Rest 15 sec in the iron, then lift onto a wire rack. Repeat for the remaining batter."
+    ],
+    "swaps": [
+      "Powdered allulose or monk fruit only (never sugar/honey/stevia).",
+      "Top with whipped cream and raspberries; for a savoury version omit cocoa and sweetener and add a little more almond flour."
+    ]
+  },
+  {
+    "id": "b9",
+    "cat": "breakfast",
+    "name": "Crunchy Low-Carb Keto Granola",
+    "chef": "Katrin Nürnberger",
+    "source": "Sugar Free Londoner",
+    "url": "https://sugarfreelondoner.com/low-carb-granola-keto-sugar-free/",
+    "serves": 15,
+    "kcal": 270,
+    "protein": 8.8,
+    "carbs": 8.1,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 30,
+    "ing": [
+      {
+        "item": "Whole almonds",
+        "qty": 150,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Walnut halves",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Pecans",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Pumpkin seeds",
+        "qty": 65,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Sunflower seeds",
+        "qty": 65,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Milled flaxseed",
+        "qty": 40,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Unflavoured whey protein powder",
+        "qty": 30,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Unsweetened coconut flakes/chips",
+        "qty": 90,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Smooth almond butter",
+        "qty": 80,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Water",
+        "qty": 80,
+        "unit": "ml",
+        "aisle": "Other"
+      },
+      {
+        "item": "Freeze-dried raspberries",
+        "qty": 4,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Granulated erythritol/monk-fruit sweetener",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Sugar-free vanilla extract",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Preheat oven to 150°C / 300°F.",
+      "Pulse almonds, walnuts and pecans to a mix of small and large pieces; repeat with the pumpkin and sunflower seeds.",
+      "Tip nuts and seeds into a bowl; add the remaining ingredients (reserving 2 tbsp raspberries) and mix to a sticky mixture, adding a splash more water if dry.",
+      "Press firmly onto a parchment-lined baking sheet in an even layer.",
+      "Bake 25–30 min until golden, turning the tray after 20 min. Cool, break into clusters and stir through the reserved raspberries."
+    ],
+    "swaps": [
+      "Sweetener is erythritol/monk fruit — compliant (never sugar/honey/stevia).",
+      "Make-ahead batch (15 × 50g portions); serve with Greek yogurt, berries or almond milk.",
+      "Swap whey for a dairy-free protein or omit; use cinnamon if raspberries unavailable."
+    ]
+  },
+  {
+    "id": "b10",
+    "cat": "breakfast",
+    "name": "Baked Eggs in Avocado with Keto Toast",
+    "chef": "Lisa Bryan",
+    "source": "Downshiftology (baked eggs); keto toast added by Galley",
+    "url": "https://downshiftology.com/recipes/baked-eggs-in-avocado-two-ways/",
+    "serves": 4,
+    "kcal": 293,
+    "protein": 13,
+    "carbs": 9,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 18,
+    "ing": [
+      {
+        "item": "Ripe avocados, halved & stoned",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Eggs",
+        "qty": 4,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Low-carb bread (~1g net carb/slice)",
+        "qty": 4,
+        "unit": "slices",
+        "aisle": "Bakery"
+      },
+      {
+        "item": "Butter, for the toast",
+        "qty": null,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Kosher salt",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Black pepper",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Chopped chives or crumbled bacon, to top (optional)",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Preheat oven to 220°C / 425°F.",
+      "Scoop a little flesh from each avocado half so the egg fits; sit the halves snugly in a baking dish to keep them upright.",
+      "Crack one egg into each avocado half; season with salt and pepper.",
+      "Bake 15–20 min until the whites are set to your liking.",
+      "Meanwhile toast and lightly butter the low-carb bread. Top the avocados with chives or bacon and serve each portion with a slice of toast."
+    ],
+    "swaps": [
+      "No sweetener required.",
+      "Macros recomputed to include 1 slice of low-carb bread per portion: avocado-egg 223 kcal/8g/7g + toast ≈70 kcal/~1g net/6g ≈ 293 kcal / 9g total (~3g net) / 13g protein.",
+      "Uses a low-carb bread at ~1g net carb per slice (per Sir's available loaf)."
+    ]
+  },
+  {
+    "id": "l1",
+    "cat": "lunch",
+    "name": "Seared tuna Nicoise salad",
+    "chef": "Cathy Roma",
+    "source": "What Should I Make For...",
+    "url": "https://whatshouldimakefor.com/seared-tuna-nicoise-salad/",
+    "serves": 6,
+    "kcal": 511,
+    "protein": 45,
+    "carbs": 22,
+    "carbType": "total",
+    "prep": 26,
+    "cook": 4,
+    "ing": [
+      {
+        "item": "Tuna steaks",
+        "qty": 900,
+        "unit": "g",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Baby potatoes",
+        "qty": 450,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Lettuce",
+        "qty": 1,
+        "unit": "head",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Green beans",
+        "qty": 225,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cucumber",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cherry tomatoes",
+        "qty": 1,
+        "unit": "pint",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Black olives",
+        "qty": 0.5,
+        "unit": "cup",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Anchovies",
+        "qty": 1,
+        "unit": "tin",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Eggs",
+        "qty": 3,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Dijon mustard",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Sherry vinegar",
+        "qty": 3,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 5,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Whisk the Dijon, sherry vinegar, a little garlic powder, salt and pepper, then whisk in the olive oil to a smooth dressing.",
+      "Boil the halved baby potatoes until tender; drain and toss with a little dressing.",
+      "Blanch the green beans until crisp-tender; cool.",
+      "Rub the tuna with oil and seasoning and sear 2 minutes a side, keeping the centre rare; slice thinly.",
+      "Lay lettuce over a platter and arrange the potatoes, beans, cucumber, tomatoes, olives, anchovies, eggs and tuna in clusters.",
+      "Drizzle with the remaining dressing and serve."
+    ],
+    "swaps": [
+      "Omit the potatoes (use cucumber or artichoke hearts) to drop to ~14g carbs.",
+      "Use well-drained tinned tuna in olive oil for a budget, no-cook version.",
+      "Skip the anchovies for a milder salad."
+    ]
+  },
+  {
+    "id": "l2",
+    "cat": "lunch",
+    "name": "Harissa chicken & pearl couscous salad with preserved-lemon dressing",
+    "chef": "Olive Magazine",
+    "source": "Olive Magazine",
+    "url": "https://www.olivemagazine.com/recipes/quick-and-easy/harissa-chicken-and-couscous-salad-with-preserved-lemon-dressing/",
+    "serves": 2,
+    "kcal": 620,
+    "protein": 50.2,
+    "carbs": 27,
+    "carbType": "net",
+    "prep": 10,
+    "cook": 20,
+    "ing": [
+      {
+        "item": "Chicken breast",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Rose harissa",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Pearl couscous",
+        "qty": 40,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Red onion",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Red pepper",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cucumber",
+        "qty": 0.5,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parsley",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Coriander",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Hazelnuts",
+        "qty": 20,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Preserved lemons",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Heat oven to 220C. Season the chicken, brush all over with the harissa and roast on a lined tray for 20 minutes until charred and cooked through; rest, then slice.",
+      "Put the pearl couscous in a pan of boiling salted water and simmer 6-8 minutes until just tender; drain and cool slightly.",
+      "Make the dressing: finely chop the preserved lemon rind and whisk with the olive oil and lemon juice; season.",
+      "Toss the couscous with the diced red onion, pepper, cucumber and torn herbs and most of the dressing.",
+      "Divide between 2 bowls, top with the sliced harissa chicken and toasted hazelnuts, and spoon over the remaining dressing."
+    ],
+    "swaps": [
+      "Use mild harissa if you are sensitive to heat.",
+      "Swap hazelnuts for toasted pine nuts, or omit for nut-free.",
+      "No preserved lemon? Use 1 tsp lemon zest with a pinch of salt.",
+      "For fewer carbs still, halve the pearl couscous and add extra cucumber and pepper."
+    ]
+  },
+  {
+    "id": "l3",
+    "cat": "lunch",
+    "name": "Smoky red lentil & chorizo soup with paprika & yogurt swirl",
+    "chef": "BBC Good Food",
+    "source": "BBC Good Food ME",
+    "url": "https://www.bbcgoodfoodme.com/recipes/red-lentil-and-chorizo-soup/",
+    "serves": 6,
+    "kcal": 260,
+    "protein": 18,
+    "carbs": 16,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 50,
+    "ing": [
+      {
+        "item": "Olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Chorizo",
+        "qty": 200,
+        "unit": "g",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Onion",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Carrots",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cumin seeds",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic",
+        "qty": 3,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Smoked paprika",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Red wine vinegar",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Red lentils",
+        "qty": 250,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Canned tomatoes",
+        "qty": 2,
+        "unit": "can",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Chicken stock",
+        "qty": 850,
+        "unit": "ml",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Yogurt",
+        "qty": null,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Fry the diced chorizo until crisp; lift out, leaving the oil.",
+      "Soften onion, carrots and cumin in the fat for 10 minutes, then add garlic for 1 minute.",
+      "Add paprika, a splash of vinegar, then the lentils, tomatoes and stock.",
+      "Simmer 30 minutes until the lentils are tender; blitz until nearly smooth.",
+      "Serve with a yogurt swirl and the crisp chorizo on top."
+    ],
+    "swaps": [
+      "Use veggie chorizo and vegetable stock to make it meat-free.",
+      "Swap the yogurt for low-fat creme fraiche.",
+      "Serve with cucumber sticks instead of bread to keep it low-carb."
+    ]
+  },
+  {
+    "id": "l4",
+    "cat": "lunch",
+    "name": "Classic Greek salad with feta",
+    "chef": "Lisa Bryan",
+    "source": "Downshiftology",
+    "url": "https://downshiftology.com/recipes/greek-salad/",
+    "serves": 4,
+    "kcal": 396,
+    "protein": 7,
+    "carbs": 10,
+    "carbType": "net",
+    "prep": 5,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Cucumber",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cherry tomatoes",
+        "qty": 1,
+        "unit": "pint",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Green pepper",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Red onion",
+        "qty": 0.5,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Kalamata olives",
+        "qty": 0.5,
+        "unit": "cup",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Feta",
+        "qty": 120,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Red wine vinegar",
+        "qty": 0.33,
+        "unit": "cup",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Dijon mustard",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic",
+        "qty": 2,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Dried oregano",
+        "qty": 0.5,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 0.5,
+        "unit": "cup",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Add the diced cucumber, halved tomatoes, diced pepper, sliced red onion, olives and crumbled feta to a large bowl.",
+      "Whisk the red wine vinegar, lemon juice, Dijon, garlic, oregano, salt and pepper.",
+      "Whisking, drizzle in the olive oil until emulsified.",
+      "Pour over the salad, toss gently and serve.",
+      "For a lighter dressing, use 3 tbsp oil instead of half a cup."
+    ],
+    "swaps": [
+      "Add grilled chicken or chickpeas to make it a fuller protein lunch.",
+      "Reduce olive oil to 3 tbsp to roughly halve the calories.",
+      "Use block feta in brine for firmer texture and less salt."
+    ]
+  },
+  {
+    "id": "l5",
+    "cat": "lunch",
+    "name": "Open steak sandwich with balsamic shallots, horseradish & rocket",
+    "chef": "Olive Magazine",
+    "source": "Olive Magazine (adapted, low-carb bread)",
+    "url": "https://www.olivemagazine.com/recipes/open-steak-sandwich-with-balsamic-shallots/",
+    "serves": 2,
+    "kcal": 568,
+    "protein": 56.7,
+    "carbs": 22,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 20,
+    "ing": [
+      {
+        "item": "Olive oil",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Shallots",
+        "qty": 8,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Balsamic vinegar",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Fillet steak",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Creme fraiche",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Horseradish",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Low-carb bread",
+        "qty": 2,
+        "unit": "slice",
+        "aisle": "Bakery"
+      },
+      {
+        "item": "Rocket",
+        "qty": 1,
+        "unit": "handful",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Fry the sliced shallots gently 10-12 minutes until soft, add the balsamic and bubble until evaporated.",
+      "Season and griddle the steaks 2-3 minutes a side; rest.",
+      "Mix the creme fraiche with the horseradish.",
+      "Toast the low-carb bread.",
+      "Spread with horseradish cream, top with shallots, sliced steak and rocket."
+    ],
+    "swaps": [
+      "Swap fillet for sirloin to save money.",
+      "Use Greek yogurt instead of creme fraiche.",
+      "Pile onto rocket alone (no bread) to go lower still."
+    ]
+  },
+  {
+    "id": "l6",
+    "cat": "lunch",
+    "name": "Open-faced tuna melt with cheddar, tomato & crunchy veg",
+    "chef": "Gina Homolka",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/skinny-tuna-melt/",
+    "serves": 2,
+    "kcal": 231,
+    "protein": 28.5,
+    "carbs": 14.5,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 5,
+    "ing": [
+      {
+        "item": "Canned tuna",
+        "qty": 1,
+        "unit": "can",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Carrots",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Celery",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Red onion",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Mayonnaise",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Red wine vinegar",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Whole wheat bread",
+        "qty": 2,
+        "unit": "slice",
+        "aisle": "Bakery"
+      },
+      {
+        "item": "Cheddar",
+        "qty": 2,
+        "unit": "slice",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Tomato",
+        "qty": 2,
+        "unit": "slice",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Mix the drained tuna with minced carrot, celery, onion, mayo, vinegar and seasoning.",
+      "Lay the bread in an oiled pan over low heat; top each with a cheese slice.",
+      "Spoon over the tuna salad and add a tomato slice.",
+      "Cook on low until the cheese melts and the bread is toasty."
+    ],
+    "swaps": [
+      "Use cloud bread or a portobello cap for near-zero carbs.",
+      "Swap mayo for 0% Greek yogurt.",
+      "Use dairy-free cheese."
+    ]
+  },
+  {
+    "id": "l7",
+    "cat": "lunch",
+    "name": "Light chicken Caesar with creme fraiche dressing & parmesan",
+    "chef": "Olive Magazine",
+    "source": "Olive Magazine",
+    "url": "https://www.olivemagazine.com/recipes/healthy/light-chicken-caesar/",
+    "serves": 2,
+    "kcal": 382,
+    "protein": 30.3,
+    "carbs": 24.2,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 20,
+    "ing": [
+      {
+        "item": "Ciabatta",
+        "qty": 2,
+        "unit": "slice",
+        "aisle": "Bakery"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Creme fraiche",
+        "qty": 4,
+        "unit": "tbsp",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Dijon mustard",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Worcestershire sauce",
+        "qty": 0.5,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic",
+        "qty": 0.5,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parmesan",
+        "qty": 30,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Lemon",
+        "qty": 0.5,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Chicken breast",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Little gem lettuce",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Spring onions",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Heat oven to 200C. Toss the ciabatta chunks in oil and salt; bake 10-15 minutes until crunchy.",
+      "Mix creme fraiche, mustard, Worcestershire, garlic, grated parmesan and lemon juice; loosen with water.",
+      "Toss the torn lettuce with half the dressing and plate up.",
+      "Top with sliced cooked chicken, croutons and spring onions.",
+      "Drizzle the rest of the dressing and shave over parmesan."
+    ],
+    "swaps": [
+      "Bake parmesan crisps instead of croutons to drop carbs to ~5g.",
+      "Use prawns or smoked salmon instead of chicken.",
+      "Use 0% Greek yogurt for the dressing."
+    ]
+  },
+  {
+    "id": "l8",
+    "cat": "lunch",
+    "name": "Basil Chicken & Avocado Salad",
+    "chef": "Gina Homolka",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/chicken-salad-with-avocado/",
+    "serves": 4,
+    "kcal": 255,
+    "protein": 21.5,
+    "carbs": 10.5,
+    "carbType": "total",
+    "prep": 15,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Ripe tomatoes, cut into wedges",
+        "qty": 3,
+        "unit": "large",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Rotisserie chicken breast",
+        "qty": 12,
+        "unit": "oz",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Avocado, sliced",
+        "qty": 5,
+        "unit": "oz",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Extra virgin olive oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Small fresh basil leaves",
+        "qty": 0.5,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Kosher salt",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Black pepper",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Divide the tomatoes between 4 plates or bowls.",
+      "Shred the chicken into large pieces and arrange over the tomatoes with the avocado.",
+      "Drizzle with olive oil, squeeze over the lemon, and season with salt and pepper.",
+      "Top with the fresh basil and serve."
+    ],
+    "swaps": [
+      "No sweetener required; naturally low-carb.",
+      "Swap basil for peppery arugula if preferred; cut avocado just before serving."
+    ]
+  },
+  {
+    "id": "l9",
+    "cat": "lunch",
+    "name": "Classic Cobb Salad",
+    "chef": "Lisa Bryan",
+    "source": "Downshiftology",
+    "url": "https://downshiftology.com/recipes/cobb-salad/",
+    "serves": 2,
+    "kcal": 531,
+    "protein": 31,
+    "carbs": 18,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 20,
+    "ing": [
+      {
+        "item": "Romaine or mixed greens, chopped",
+        "qty": 6,
+        "unit": "cups",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Chicken breast, cooked & diced",
+        "qty": 2,
+        "unit": "small",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Bacon, cooked & crumbled",
+        "qty": 4,
+        "unit": "slices",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Hard-boiled eggs, sliced",
+        "qty": 2,
+        "unit": "large",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Cherry tomatoes, halved",
+        "qty": 1,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Avocado, diced",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Blue cheese, crumbled",
+        "qty": 0.5,
+        "unit": "cup",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Extra virgin olive oil",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Red wine vinegar",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Dijon mustard",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic clove, minced",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Salt & pepper",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Whisk the olive oil, red wine vinegar, Dijon, garlic, salt and pepper into a vinaigrette.",
+      "Arrange the greens on a platter or in bowls.",
+      "Top in neat rows with chicken, bacon, egg, tomatoes, avocado and blue cheese.",
+      "Drizzle with the vinaigrette just before serving."
+    ],
+    "swaps": [
+      "Vinaigrette contains no sweetener - compliant as written.",
+      "App caps the portion at 600 kcal; reduce blue cheese to trim calories if desired."
+    ]
+  },
+  {
+    "id": "l10",
+    "cat": "lunch",
+    "name": "Shrimp, Asparagus & Avocado Salad",
+    "chef": "Lisa Bryan",
+    "source": "Downshiftology",
+    "url": "https://downshiftology.com/recipes/shrimp-asparagus-avocado-salad/",
+    "serves": 4,
+    "kcal": 233,
+    "protein": 25,
+    "carbs": 7,
+    "carbType": "total",
+    "prep": 15,
+    "cook": 5,
+    "ing": [
+      {
+        "item": "Raw shrimp, peeled & deveined",
+        "qty": 1,
+        "unit": "lb",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Baby spinach",
+        "qty": 4,
+        "unit": "cups",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Fresh parsley, chopped",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Asparagus spears",
+        "qty": 20,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Avocado, sliced",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Green onions, sliced",
+        "qty": 3,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Extra virgin olive oil (vinaigrette)",
+        "qty": 3,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon, juiced (vinaigrette)",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Dijon mustard (vinaigrette)",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic clove, minced (vinaigrette)",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Allulose (vinaigrette, replaces honey)",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Salt & pepper",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Boil a pot of water and a sauté pan of water. Cook the shrimp in the pot and the asparagus in the pan for 2–3 min, then plunge into iced water. Drain; slice asparagus into 1½-inch pieces.",
+      "Whisk the olive oil, lemon juice, Dijon, garlic, allulose, salt and pepper into a vinaigrette.",
+      "Combine shrimp, asparagus, spinach, avocado and green onion in a bowl.",
+      "Add the dressing, season and toss gently to serve."
+    ],
+    "swaps": [
+      "The original lemon vinaigrette uses honey — replaced with allulose to comply (never sugar/honey/stevia).",
+      "Use green beans in place of asparagus, or cooked chicken instead of shrimp, for variety."
+    ]
+  },
+  {
+    "id": "d1",
+    "cat": "dinner",
+    "name": "Hearty keto cottage pie with buttery cauliflower & cheddar mash",
+    "chef": "Katrin Nurnberger",
+    "source": "Sugar Free Londoner",
+    "url": "https://sugarfreelondoner.com/keto-cottage-pie/",
+    "serves": 4,
+    "kcal": 599,
+    "protein": 35.4,
+    "carbs": 13.9,
+    "carbType": "total",
+    "prep": 30,
+    "cook": 20,
+    "ing": [
+      {
+        "item": "Cauliflower",
+        "qty": 700,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Butter",
+        "qty": 30,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Cream cheese",
+        "qty": 60,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Carrot",
+        "qty": 60,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Celery",
+        "qty": 80,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Onion",
+        "qty": 70,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Rosemary",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Thyme",
+        "qty": 1.5,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Bay leaves",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic",
+        "qty": 3,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Beef mince",
+        "qty": 700,
+        "unit": "g",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Red wine",
+        "qty": 120,
+        "unit": "ml",
+        "aisle": "Other"
+      },
+      {
+        "item": "Tomato puree",
+        "qty": 45,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Soy sauce",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Beef stock",
+        "qty": 240,
+        "unit": "ml",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Boil the cauliflower until very tender, drain and dry; blend with butter and cream cheese until silky. Season.",
+      "Soften carrot, celery, onion and herbs in oil for 3 minutes, then add garlic.",
+      "Brown the beef mince, then add red wine, tomato puree and soy; reduce 2 minutes.",
+      "Add the stock and simmer 10 minutes until thick.",
+      "Top with the cauliflower mash, fork the surface and bake at 190C for 20-25 minutes until golden."
+    ],
+    "swaps": [
+      "Use lamb mince for a shepherd's pie.",
+      "Use grated cheddar in the mash instead of cream cheese.",
+      "Swap soy for Worcestershire (not gluten-free)."
+    ]
+  },
+  {
+    "id": "d2",
+    "cat": "dinner",
+    "name": "Lemon & herb baked chicken thighs with parmesan cauliflower mash",
+    "chef": "Craig Clarke",
+    "source": "Ruled Me",
+    "url": "https://www.ruled.me/keto-lemon-chicken-with-cauliflower-mash/",
+    "serves": 6,
+    "kcal": 683,
+    "protein": 26.3,
+    "carbs": 3.9,
+    "carbType": "net",
+    "prep": 130,
+    "cook": 40,
+    "ing": [
+      {
+        "item": "Chicken thighs",
+        "qty": 900,
+        "unit": "g",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 4,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Oregano",
+        "qty": 3,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Thyme",
+        "qty": 2,
+        "unit": "tsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic",
+        "qty": 3,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cauliflower",
+        "qty": 450,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parmesan",
+        "qty": 85,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Butter",
+        "qty": 115,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Whisk oil, lemon juice, oregano, thyme, garlic, salt and pepper; coat the thighs and marinate 2+ hours.",
+      "Heat oven to 200C; bake the thighs skin-up 30-35 minutes until golden and 74C inside.",
+      "Boil the cauliflower until tender; drain and steam-dry.",
+      "Blitz the cauliflower with parmesan, melted butter and a little lemon until smooth; season.",
+      "Serve the thighs on the mash with lemon wedges."
+    ],
+    "swaps": [
+      "Use boneless skinless thighs to cut fat.",
+      "Use nutritional yeast for a dairy-free mash.",
+      "Swap chicken for white fish, baking 15 minutes."
+    ]
+  },
+  {
+    "id": "d3",
+    "cat": "dinner",
+    "name": "Pan-seared salmon with lemon caper salsa & rocket",
+    "chef": "Olive Magazine",
+    "source": "Olive Magazine",
+    "url": "https://www.olivemagazine.com/recipes/fish-and-seafood/salmon-with-lemon-caper-salsa/",
+    "serves": 1,
+    "kcal": 400,
+    "protein": 30.7,
+    "carbs": 0.4,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 10,
+    "ing": [
+      {
+        "item": "Salmon fillet",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Capers",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Parsley",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Rocket",
+        "qty": 40,
+        "unit": "g",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Oil the salmon skin and place skin-down in a cold pan; season.",
+      "Set over medium heat until the skin crisps, cover and cook 4 minutes, then uncover until very crisp.",
+      "Mix lemon zest, chopped capers and parsley with a little oil and lemon juice.",
+      "Dress the rocket with the rest of the lemon.",
+      "Plate the rocket, top with salmon and spoon over the caper salsa."
+    ],
+    "swaps": [
+      "Use sea bass or trout for a lighter option.",
+      "Use chopped green olives instead of capers.",
+      "Use lemon-infused oil for extra citrus."
+    ]
+  },
+  {
+    "id": "d4",
+    "cat": "dinner",
+    "name": "Mediterranean baked cod with feta, olives & tomatoes over couscous",
+    "chef": "Dannii Martin",
+    "source": "Hungry Healthy Happy",
+    "url": "https://hungryhealthyhappy.com/mediterranean-cod-bake/",
+    "serves": 4,
+    "kcal": 172,
+    "protein": 16,
+    "carbs": 15,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 25,
+    "ing": [
+      {
+        "item": "Cod fillets",
+        "qty": 260,
+        "unit": "g",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Red onion",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic",
+        "qty": 2,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Red pepper",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Yellow pepper",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Canned tomatoes",
+        "qty": 400,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Tomato puree",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon",
+        "qty": 0.5,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cherry tomatoes",
+        "qty": 8,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parsley",
+        "qty": 15,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Basil",
+        "qty": 15,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Black olives",
+        "qty": 25,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Feta",
+        "qty": 40,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Couscous",
+        "qty": 200,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Heat oven to 200C. Soften onion, garlic and peppers in oil for 2 minutes.",
+      "Add the tomatoes, puree, lemon juice and cherry tomatoes; cook 3 minutes, stir in the herbs and season.",
+      "Pour the sauce into a dish, nestle in the cod and scatter the olives; bake 20 minutes.",
+      "Prepare the couscous with boiling stock, cover and fluff.",
+      "Crumble feta over the cod and serve on the couscous."
+    ],
+    "swaps": [
+      "Swap cod for haddock, salmon or prawns.",
+      "Use cauliflower couscous to cut carbs.",
+      "Use cheddar instead of feta for a meltier top."
+    ]
+  },
+  {
+    "id": "d5",
+    "cat": "dinner",
+    "name": "Easy tikka-spiced chicken curry with fluffy basmati",
+    "chef": "Esther Clark",
+    "source": "BBC Good Food ME",
+    "url": "https://www.bbcgoodfoodme.com/recipes/easy-chicken-curry/",
+    "serves": 4,
+    "kcal": 354,
+    "protein": 24,
+    "carbs": 10,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 45,
+    "ing": [
+      {
+        "item": "Sunflower oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Onion",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic",
+        "qty": 2,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "thumb",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Chicken thighs",
+        "qty": 6,
+        "unit": "",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Tikka paste",
+        "qty": 3,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Canned tomatoes",
+        "qty": 400,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Greek yogurt",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "bunch",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Ground almonds",
+        "qty": 50,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Basmati rice",
+        "qty": 300,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Fry the sliced onion with salt for 8-10 minutes until golden, then add garlic and ginger for a minute.",
+      "Add the diced chicken and colour for 5 minutes.",
+      "Stir in the tikka paste, then the tomatoes and 250ml water.",
+      "Simmer uncovered 25-30 minutes until rich.",
+      "Stir in the yogurt, coriander and ground almonds; serve with basmati."
+    ],
+    "swaps": [
+      "Use coconut yogurt for dairy-free.",
+      "Serve with cauliflower rice to cut carbs.",
+      "Use chickpeas and spinach for a veggie curry."
+    ]
+  },
+  {
+    "id": "d6",
+    "cat": "dinner",
+    "name": "Pan-seared fillet steak with fresh chimichurri & rocket",
+    "chef": "Olive Magazine",
+    "source": "Olive Magazine",
+    "url": "https://www.olivemagazine.com/recipes/meat-and-poultry/steak-with-chimichurri/",
+    "serves": 2,
+    "kcal": 420,
+    "protein": 33.4,
+    "carbs": 5.4,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 5,
+    "ing": [
+      {
+        "item": "Fillet steak",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 2,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Paprika",
+        "qty": 2,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Ground cumin",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic",
+        "qty": 2,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Red onion",
+        "qty": 0.5,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Red wine vinegar",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "bunch",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Extra virgin olive oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Rocket",
+        "qty": 60,
+        "unit": "g",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Mix paprika, cumin, garlic, red onion, vinegar and coriander with enough oil to make a spoonable chimichurri; season.",
+      "Heat a griddle until very hot; oil and season the steaks.",
+      "Cook 2 minutes a side for rare, more to taste; rest 2-3 minutes.",
+      "Dress the rocket with a little oil.",
+      "Plate the rocket and steak, spoon over the chimichurri."
+    ],
+    "swaps": [
+      "Use sirloin or rump to save money.",
+      "Use parsley instead of coriander.",
+      "Use an indoor griddle pan if no barbecue."
+    ]
+  },
+  {
+    "id": "d7",
+    "cat": "dinner",
+    "name": "Turkey & courgette meatballs in tomato sauce with red lentil pasta",
+    "chef": "Gastric Sleeve Recipes",
+    "source": "Gastric Sleeve Recipes",
+    "url": "https://www.gastricsleeverecipes.com/turkey-meatballs-with-tomato-lentil-pasta",
+    "serves": 3,
+    "kcal": 240,
+    "protein": 20,
+    "carbs": 18,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 25,
+    "ing": [
+      {
+        "item": "Turkey mince",
+        "qty": 225,
+        "unit": "g",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Courgette",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Onion",
+        "qty": 20,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parsley",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Egg white",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Panko breadcrumbs",
+        "qty": 11,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic powder",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Dried oregano",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 0.5,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Red lentil pasta",
+        "qty": 45,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Crushed tomatoes",
+        "qty": 182,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Dried basil",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Cook the red lentil pasta and set aside.",
+      "Mix turkey, grated and squeezed courgette, onion, parsley, egg white, breadcrumbs, garlic powder and oregano; roll into 15 meatballs.",
+      "Brown the meatballs in oil for 13-15 minutes until cooked through.",
+      "In the same pan cook the minced garlic, add crushed tomatoes and basil, then return the meatballs.",
+      "Spoon over the pasta and finish with basil and parmesan."
+    ],
+    "swaps": [
+      "Use ground almonds instead of breadcrumbs for gluten-free.",
+      "Use spiralised courgette instead of pasta for very low carb.",
+      "Use chicken mince for a change."
+    ]
+  },
+  {
+    "id": "d8",
+    "cat": "dinner",
+    "name": "Greek-style chicken traybake with feta, olives & tomatoes",
+    "chef": "Janine Ratcliffe",
+    "source": "Olive Magazine (adapted, lower-carb)",
+    "url": "https://www.olivemagazine.com/recipes/family/mediterranean-chicken-traybake/",
+    "serves": 4,
+    "kcal": 480,
+    "protein": 33.1,
+    "carbs": 20,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 55,
+    "ing": [
+      {
+        "item": "Cauliflower",
+        "qty": 500,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Courgette",
+        "qty": 250,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Red onion",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "bulb",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Chicken thighs",
+        "qty": 8,
+        "unit": "",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Baby plum tomatoes",
+        "qty": 12,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "White wine",
+        "qty": 125,
+        "unit": "ml",
+        "aisle": "Other"
+      },
+      {
+        "item": "Mixed olives",
+        "qty": 80,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Feta",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Oregano",
+        "qty": 1,
+        "unit": "handful",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Heat oven to 200C. Toss the cauliflower and courgette chunks in oil, season and roast 15 minutes.",
+      "Add onion wedges, garlic cloves, lemon wedges and chicken thighs; roast another 20 minutes.",
+      "Turn up to 220C, add tomatoes and olives and pour in the wine; roast a final 20 minutes.",
+      "Crumble over the feta and scatter the oregano.",
+      "Serve straight from the tray."
+    ],
+    "swaps": [
+      "Add aubergine to the veg mix for variety.",
+      "Use drumsticks instead of thighs to save money.",
+      "Use stock and lemon instead of wine."
+    ]
+  },
+  {
+    "id": "d9",
+    "cat": "dinner",
+    "name": "Garlic Butter Grilled Shrimp with Arugula Side Salad",
+    "chef": "Gina Homolka",
+    "source": "Skinnytaste (shrimp); side salad added by Galley",
+    "url": "https://www.skinnytaste.com/grilled-shrimp/",
+    "serves": 4,
+    "kcal": 306,
+    "protein": 38,
+    "carbs": 7,
+    "carbType": "total",
+    "prep": 15,
+    "cook": 10,
+    "ing": [
+      {
+        "item": "Jumbo shrimp, peeled & deveined, tails on",
+        "qty": 1.5,
+        "unit": "lbs",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Salted butter",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Garlic clove, grated",
+        "qty": 1,
+        "unit": "large",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Sweet paprika",
+        "qty": 0.25,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon, in wedges",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Fresh parsley, chopped",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Kosher salt & black pepper",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Baby arugula (side salad)",
+        "qty": 4,
+        "unit": "cups",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cherry tomatoes, halved (side salad)",
+        "qty": 1,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cucumber, sliced (side salad)",
+        "qty": 1,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Extra virgin olive oil (side salad)",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon juice (side salad)",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parmesan, shaved (side salad)",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Soak wooden skewers 20 min. Season shrimp with salt and pepper; thread onto skewers.",
+      "Melt butter over medium-low heat, add garlic until fragrant, then stir in paprika and remove from heat.",
+      "Grill shrimp over medium heat 2-3 min per side until opaque; brush with the garlic butter.",
+      "Toss arugula, tomatoes and cucumber with olive oil, lemon juice, salt and pepper; top with shaved parmesan.",
+      "Garnish shrimp with parsley and serve with lemon wedges alongside the salad."
+    ],
+    "swaps": [
+      "No sweetener required.",
+      "Macros recomputed to include the side salad: shrimp 202 kcal/3 g/34.5 g + salad ~104 kcal/4 g/3.7 g per portion = ~306 kcal/7 g/38 g.",
+      "Use dairy-free butter to make it dairy-free; omit parmesan to cut a little fat."
+    ]
+  },
+  {
+    "id": "d10",
+    "cat": "dinner",
+    "name": "Zucchini Lasagna",
+    "chef": "Gina Homolka",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/zucchini-lasagna/",
+    "serves": 8,
+    "kcal": 275,
+    "protein": 26,
+    "carbs": 13,
+    "carbType": "total",
+    "prep": 45,
+    "cook": 90,
+    "ing": [
+      {
+        "item": "93% lean ground beef",
+        "qty": 1,
+        "unit": "lb",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Kosher salt",
+        "qty": 1.25,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Onion, chopped",
+        "qty": 0.5,
+        "unit": "large",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic cloves, minced",
+        "qty": 3,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Crushed tomatoes",
+        "qty": 28,
+        "unit": "oz can",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Fresh basil, chopped",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Black pepper",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Zucchini, sliced thin",
+        "qty": 3,
+        "unit": "medium (8 oz each)",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Part-skim ricotta",
+        "qty": 1.5,
+        "unit": "cups",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Parmigiano Reggiano",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Large egg",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Part-skim mozzarella, shredded",
+        "qty": 16,
+        "unit": "oz (4 cups)",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Brown the beef with salt, then drain. Saute garlic and onion in olive oil, return beef, add tomatoes and basil; simmer covered 30-40 min (keep the sauce thick).",
+      "Slice zucchini thin, lightly salt, rest 10 min, then blot dry. Grill 2-3 min per side and rest on paper towels.",
+      "Mix ricotta, parmesan and egg. Heat oven to 375F (190C).",
+      "Layer sauce, zucchini, ricotta mix and mozzarella in a 9x12 dish; repeat, finishing with zucchini and sauce.",
+      "Cover and bake 30 min; uncover and bake 20 min; add remaining mozzarella and bake 10 min until melted. Rest 5-10 min."
+    ],
+    "swaps": [
+      "No sweetener required.",
+      "Salting and grilling the zucchini first prevents a watery lasagna - do not skip it."
+    ]
+  },
+  {
+    "id": "d11",
+    "cat": "dinner",
+    "name": "Spinach Stuffed Chicken Breast with Tomato & Feta",
+    "chef": "Gina Homolka",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/spinach-stuffed-chicken-breast-with-tomato-feta/",
+    "serves": 4,
+    "kcal": 407,
+    "protein": 44.5,
+    "carbs": 7,
+    "carbType": "total",
+    "prep": 15,
+    "cook": 20,
+    "ing": [
+      {
+        "item": "Boneless skinless chicken breasts (~6 oz each)",
+        "qty": 4,
+        "unit": "",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Kosher salt",
+        "qty": 0.75,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Paprika",
+        "qty": 0.75,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic powder",
+        "qty": 0.5,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Baby spinach, chopped",
+        "qty": 1,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Sun-dried tomatoes in oil, drained & chopped",
+        "qty": 0.67,
+        "unit": "cup",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Feta cheese, crumbled",
+        "qty": 0.67,
+        "unit": "cup",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Shallot, chopped",
+        "qty": 1,
+        "unit": "medium",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic clove, minced",
+        "qty": 1,
+        "unit": "large",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Fresh basil, chopped",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Panko (or crushed pork rinds)",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Fresh oregano, chopped",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Grated Parmesan",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Olive oil, divided",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Preheat oven to 220°C / 425°F. Cut a pocket into the side of each breast (not all the way through). Season both sides with the salt, paprika and garlic powder.",
+      "Combine the spinach, sun-dried tomatoes, feta, shallot, garlic, basil, panko, oregano, Parmesan, a pinch of salt and ½ tbsp olive oil.",
+      "Stuff ~¾ cup of the mixture into each breast; secure with toothpicks if needed.",
+      "Heat an oven-safe skillet over medium, add remaining oil and sear the chicken 2–3 min per side until browned.",
+      "Transfer to the oven and bake 12–15 min until the chicken reaches 74°C / 165°F. Rest 5 min, remove toothpicks and serve."
+    ],
+    "swaps": [
+      "No sweetener required.",
+      "Swap the panko for crushed pork rinds or ground almond to shave the last few carbs.",
+      "Serve with a green salad to keep it a meal-in-one."
+    ]
+  },
+  {
+    "id": "d12",
+    "cat": "dinner",
+    "name": "Mediterranean Boneless Pork Chops with Summer Veggies",
+    "chef": "Gina Homolka",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/mediterranean-boneless-pork-chops/",
+    "serves": 4,
+    "kcal": 230,
+    "protein": 28,
+    "carbs": 9,
+    "carbType": "total",
+    "prep": 15,
+    "cook": 20,
+    "ing": [
+      {
+        "item": "Thin-sliced centre-cut boneless pork chops",
+        "qty": 16,
+        "unit": "oz",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Montreal chicken seasoning (or seasoned salt)",
+        "qty": 0.75,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Zucchini (~6 oz), trimmed",
+        "qty": 1,
+        "unit": "small",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Yellow squash (~6 oz), trimmed",
+        "qty": 1,
+        "unit": "small",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Grape tomatoes, halved",
+        "qty": 1,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Extra virgin olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Kosher salt & cracked pepper",
+        "qty": 0.25,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Dried oregano",
+        "qty": 0.25,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic cloves, thinly sliced",
+        "qty": 3,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cooking spray",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Kalamata olives, pitted & sliced",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Feta cheese, crumbled",
+        "qty": 0.25,
+        "unit": "cup",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Lemon, juiced (½)",
+        "qty": 0.5,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Grated lemon rind",
+        "qty": 1,
+        "unit": "tsp",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Preheat oven to 230°C / 450°F. Season the pork with Montreal seasoning.",
+      "Julienne the zucchini and squash. Toss the tomatoes with ½ tbsp oil, salt, pepper and oregano; roast 10 min, add the sliced garlic and roast 5 min more. Set aside; reduce oven to 95°C / 200°F.",
+      "Sauté the julienned squash in the remaining ½ tbsp oil with a pinch of salt ~5 min until tender; add to the tomatoes and keep warm in the oven.",
+      "Working in two batches, sear the pork in a cooking-sprayed skillet over medium-high 1½–2 min per side (don't overcook).",
+      "Toss the vegetables with olives, lemon juice and rind; spoon over the pork and finish with feta."
+    ],
+    "swaps": [
+      "No sweetener required; feta is in, halloumi safely out.",
+      "Use chicken cutlets in place of pork if preferred."
+    ]
+  },
+  {
+    "id": "s1",
+    "cat": "snack",
+    "name": "Cinnamon Greek yogurt with fresh strawberries",
+    "chef": "USDA FoodData Central",
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170903/nutrients",
+    "serves": 1,
+    "kcal": 203,
+    "protein": 25,
+    "carbs": 15.6,
+    "carbType": "total",
+    "prep": 3,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Greek yogurt",
+        "qty": 1,
+        "unit": "cup",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Strawberries",
+        "qty": 0.5,
+        "unit": "cup",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Cinnamon",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Spoon yogurt into a bowl.",
+      "Hull and halve the strawberries and scatter over.",
+      "Dust with cinnamon and serve."
+    ],
+    "swaps": [
+      "Use raspberries for fewer carbs.",
+      "Use 0% Greek yogurt to save ~30 kcal."
+    ]
+  },
+  {
+    "id": "s2",
+    "cat": "snack",
+    "name": "Pickled egg",
+    "chef": "USDA FoodData Central",
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/2707167/nutrients",
+    "serves": 1,
+    "kcal": 77,
+    "protein": 6.2,
+    "carbs": 0.6,
+    "carbType": "total",
+    "prep": 1,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Pickled eggs",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Lift an egg from the brine.",
+      "Halve if you like and serve."
+    ],
+    "swaps": [
+      "Season with smoked paprika or hot sauce.",
+      "Use quail eggs for a smaller bite."
+    ]
+  },
+  {
+    "id": "s3",
+    "cat": "snack",
+    "name": "Carrot sticks with creamy hummus",
+    "chef": "USDA FoodData Central",
+    "source": "USDA FoodData Central",
+    "url": "https://www.nutritionvalue.org/Hummus%2C_commercial_nutritional_value.html",
+    "serves": 1,
+    "kcal": 122,
+    "protein": 3.4,
+    "carbs": 15.6,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Carrots",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Hummus",
+        "qty": 30,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Cut the carrots into batons.",
+      "Serve alongside a pot of hummus."
+    ],
+    "swaps": [
+      "Use celery sticks to cut carbs further.",
+      "Try roasted red pepper hummus."
+    ]
+  },
+  {
+    "id": "s4",
+    "cat": "snack",
+    "name": "Apple slices with natural peanut butter",
+    "chef": "USDA FoodData Central",
+    "source": "USDA FoodData Central",
+    "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/100396.pdf",
+    "serves": 1,
+    "kcal": 247,
+    "protein": 7.2,
+    "carbs": 20.6,
+    "carbType": "total",
+    "prep": 3,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Apple",
+        "qty": 0.5,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Peanut butter",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Core and slice half an apple.",
+      "Serve with the peanut butter to dip or spread."
+    ],
+    "swaps": [
+      "Use almond butter for slightly fewer carbs.",
+      "Choose a tart Granny Smith to lower the sugar load.",
+      "Swap the apple for celery sticks to go very low-carb."
+    ]
+  },
+  {
+    "id": "s5",
+    "cat": "snack",
+    "name": "Turkey & mozzarella cheese roll-ups",
+    "chef": "USDA FoodData Central",
+    "source": "USDA FoodData Central",
+    "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/100121.pdf",
+    "serves": 1,
+    "kcal": 284,
+    "protein": 34,
+    "carbs": 2.2,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Sliced turkey",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Meat & Seafood"
+      },
+      {
+        "item": "Cheese sticks",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Lay the turkey slices flat.",
+      "Place half a cheese stick at one end and roll up.",
+      "Secure with a cocktail stick if needed."
+    ],
+    "swaps": [
+      "Use pepper jack for a kick.",
+      "Add a smear of mustard inside for flavour with zero carbs."
+    ]
+  },
+  {
+    "id": "s6",
+    "cat": "snack",
+    "name": "Natural almonds (1 oz)",
+    "chef": "USDA FoodData Central",
+    "source": "USDA FoodData Central",
+    "url": "https://www.nutritionvalue.org/Nuts%2C_almonds_nutritional_value.html",
+    "serves": 1,
+    "kcal": 162,
+    "protein": 5.9,
+    "carbs": 6.1,
+    "carbType": "total",
+    "prep": 0,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Almonds",
+        "qty": 28,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Weigh out an ounce (about 23 almonds) and serve."
+    ],
+    "swaps": [
+      "Use walnuts for an omega-3 boost.",
+      "Use macadamias for higher fat, lower carb."
+    ]
+  },
+  {
+    "id": "s7",
+    "cat": "snack",
+    "name": "Crispy pork scratchings",
+    "chef": "USDA FoodData Central",
+    "source": "USDA FoodData Central",
+    "url": "https://tools.myfooddata.com/nutrition-facts/2705902/wt1",
+    "serves": 1,
+    "kcal": 152,
+    "protein": 17.2,
+    "carbs": 0,
+    "carbType": "total",
+    "prep": 0,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Pork scratchings",
+        "qty": 1,
+        "unit": "bag",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Open and serve."
+    ],
+    "swaps": [
+      "Choose a low-sodium variety.",
+      "Try chilli-seasoned, still zero carbs."
+    ]
+  },
+  {
+    "id": "s8",
+    "cat": "snack",
+    "name": "85% dark chocolate with fresh strawberries",
+    "chef": "USDA FoodData Central",
+    "source": "USDA FoodData Central",
+    "url": "https://tools.myfooddata.com/nutrition-facts/170273/wt1",
+    "serves": 1,
+    "kcal": 194,
+    "protein": 2.7,
+    "carbs": 18.9,
+    "carbType": "total",
+    "prep": 2,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Dark chocolate",
+        "qty": 28,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Strawberries",
+        "qty": 0.5,
+        "unit": "cup",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Break the chocolate into pieces.",
+      "Hull and halve the strawberries and serve together."
+    ],
+    "swaps": [
+      "Use 90% chocolate to drop ~2g carbs.",
+      "Use raspberries for a sharper contrast."
+    ]
+  },
+  {
+    "id": "sa1",
+    "cat": "sauce",
+    "name": "Chimichurri with coriander, parsley, garlic & green chilli",
+    "chef": "BBC Good Food",
+    "source": "BBC Good Food ME",
+    "url": "https://www.bbcgoodfoodme.com/recipes/chimichurri-sauce/",
+    "serves": 4,
+    "kcal": 113,
+    "protein": 1,
+    "carbs": 2,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "pack",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parsley",
+        "qty": 1,
+        "unit": "pack",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic",
+        "qty": 2,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Onion",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Green chilli",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 5,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "White wine vinegar",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Finely chop the herbs, garlic, onion and chilli.",
+      "Combine in a bowl with the oil, vinegar and salt.",
+      "Mix well, taste and adjust. Serve or keep a few days."
+    ],
+    "swaps": [
+      "Omit the chilli for a milder sauce.",
+      "Use all parsley for a classic Argentine style."
+    ]
+  },
+  {
+    "id": "sa2",
+    "cat": "sauce",
+    "name": "Classic Greek tzatziki with cucumber, garlic & dill",
+    "chef": "Carolina Doriti",
+    "source": "delicious. magazine",
+    "url": "https://www.deliciousmagazine.co.uk/recipes/tzatziki/",
+    "serves": 6,
+    "kcal": 181,
+    "protein": 3.7,
+    "carbs": 3.5,
+    "carbType": "total",
+    "prep": 20,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Greek yogurt",
+        "qty": 400,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Cucumber",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Garlic",
+        "qty": 3,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "White wine vinegar",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 90,
+        "unit": "ml",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Dill",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Grate the cucumber, salt it, rest 10 minutes and squeeze dry.",
+      "Mix the yogurt and cucumber with the garlic and vinegar.",
+      "Whisk in the oil gradually; season.",
+      "Fold in the dill and serve chilled."
+    ],
+    "swaps": [
+      "Use thick coconut yogurt for dairy-free.",
+      "Use 3 tbsp oil to cut the fat and calories."
+    ]
+  },
+  {
+    "id": "sa3",
+    "cat": "sauce",
+    "name": "Classic Dijon mustard vinaigrette",
+    "chef": "delicious. magazine",
+    "source": "delicious. magazine",
+    "url": "https://www.deliciousmagazine.co.uk/recipes/classic-vinaigrette/",
+    "serves": 8,
+    "kcal": 69,
+    "protein": 0.1,
+    "carbs": 0.4,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Dijon mustard",
+        "qty": 2,
+        "unit": "tsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Sugar",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Wine vinegar",
+        "qty": 2,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 7,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Whisk the mustard, sugar and vinegar with seasoning.",
+      "Drizzle in the oil while whisking until it emulsifies.",
+      "Taste, adjust, and shake before each use."
+    ],
+    "swaps": [
+      "Use wholegrain mustard for more texture.",
+      "Use avocado oil for a neutral, stable option."
+    ]
+  },
+  {
+    "id": "sa4",
+    "cat": "sauce",
+    "name": "Punchy basil & parsley pesto with parmesan, anchovy & capers",
+    "chef": "delicious. magazine",
+    "source": "delicious. magazine",
+    "url": "https://www.deliciousmagazine.co.uk/recipes/punchy-pesto/",
+    "serves": 6,
+    "kcal": 122,
+    "protein": 3,
+    "carbs": 0.7,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Basil",
+        "qty": 1,
+        "unit": "handful",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parsley",
+        "qty": 1,
+        "unit": "handful",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parmesan",
+        "qty": 40,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Anchovies",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Capers",
+        "qty": 1,
+        "unit": "tbsp",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Olive oil",
+        "qty": 80,
+        "unit": "ml",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Blitz the herbs, parmesan, anchovy, capers and garlic to a rough paste.",
+      "Add salt and the oil and pulse to combine, keeping texture.",
+      "Adjust with lemon to taste; keeps a week."
+    ],
+    "swaps": [
+      "Omit anchovies and add nutritional yeast.",
+      "Use dairy-free hard cheese or extra pine nuts for dairy-free."
+    ]
+  },
+  {
+    "id": "sa5",
+    "cat": "sauce",
+    "name": "Classic garlic & parsley herb butter",
+    "chef": "BBC Good Food",
+    "source": "BBC Good Food ME",
+    "url": "https://www.bbcgoodfoodme.com/recipes/garlic-butter/",
+    "serves": 8,
+    "kcal": 36,
+    "protein": 0,
+    "carbs": 0,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Butter",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "clove",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Parsley",
+        "qty": 2,
+        "unit": "tsp",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Soften the butter to room temperature.",
+      "Beat with the crushed garlic and parsley.",
+      "Season, roll into a log and chill until firm."
+    ],
+    "swaps": [
+      "Use vegan block butter for dairy-free.",
+      "Add lemon zest and chilli flakes for brightness."
+    ]
+  },
+  {
+    "id": "de1",
+    "cat": "dessert",
+    "name": "French-style sugar-free dark chocolate mousse",
+    "chef": "Katrin Nurnberger",
+    "source": "Sugar Free Londoner",
+    "url": "https://sugarfreelondoner.com/low-carb-chocolate-mousse-recipe-sugar-free/",
+    "serves": 6,
+    "kcal": 255,
+    "protein": 9.8,
+    "carbs": 14.8,
+    "carbType": "total",
+    "prep": 10,
+    "cook": 0,
+    "ing": [
+      {
+        "item": "Unsweetened chocolate",
+        "qty": 170,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Eggs",
+        "qty": 6,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Allulose",
+        "qty": 75,
+        "unit": "ml",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Melt the chocolate gently, stir in the allulose and cool to lukewarm.",
+      "Whisk the egg whites to stiff peaks.",
+      "Stir the yolks into the chocolate, then fold in the whites in additions.",
+      "Spoon into 6 glasses and chill at least 30 minutes."
+    ],
+    "swaps": [
+      "Already dairy-free; top with whipped coconut cream.",
+      "Egg-free: use the mascarpone-mousse variation."
+    ]
+  },
+  {
+    "id": "de2",
+    "cat": "dessert",
+    "name": "Low-carb vanilla panna cotta with strawberry-rhubarb sauce",
+    "chef": "Carolyn Ketchum",
+    "source": "Diet Doctor",
+    "url": "https://www.dietdoctor.com/recipes/low-carb-vanilla-panna-cotta-with-strawberry-rhubarb-sauce",
+    "serves": 4,
+    "kcal": 326,
+    "protein": 4,
+    "carbs": 4,
+    "carbType": "net",
+    "prep": 15,
+    "cook": 10,
+    "ing": [
+      {
+        "item": "Double cream",
+        "qty": 350,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Almond milk",
+        "qty": 120,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Gelatin",
+        "qty": 6,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Erythritol/monk-fruit",
+        "qty": 45,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Vanilla extract",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Rhubarb",
+        "qty": 140,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Strawberries",
+        "qty": 45,
+        "unit": "g",
+        "aisle": "Produce"
+      }
+    ],
+    "method": [
+      "Bloom the gelatin in the cream and almond milk, then heat until it just simmers and dissolves.",
+      "Whisk in the sweetener and vanilla; divide between ramekins and chill 3 hours.",
+      "Simmer rhubarb and strawberries with sweetener and a splash of water until soft; cool.",
+      "Turn out the panna cottas and spoon over the sauce."
+    ],
+    "swaps": [
+      "Dairy-free: use full-fat coconut cream throughout.",
+      "Use raspberries or blueberries instead of rhubarb."
+    ]
+  },
+  {
+    "id": "de3",
+    "cat": "dessert",
+    "name": "Sugar-free lemon posset (3-ingredient)",
+    "chef": "Katrin Nurnberger",
+    "source": "Sugar Free Londoner",
+    "url": "https://sugarfreelondoner.com/sugar-free-lemon-posset/",
+    "serves": 6,
+    "kcal": 247,
+    "protein": 1.3,
+    "carbs": 2.6,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 5,
+    "ing": [
+      {
+        "item": "Double cream",
+        "qty": 400,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Lemons",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Allulose",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Zest and juice the lemons.",
+      "Heat the cream and allulose gently until dissolved, then bubble 2-3 minutes.",
+      "Off the heat, stir in the lemon juice and zest.",
+      "Pour into 6 cups and chill at least 3 hours."
+    ],
+    "swaps": [
+      "Dairy-free: use full-fat tinned coconut cream.",
+      "Use lime instead of lemon."
+    ]
+  },
+  {
+    "id": "de4",
+    "cat": "dessert",
+    "name": "Keto Eton mess with erythritol meringue & strawberries",
+    "chef": "Sahil Makhija",
+    "source": "Headbanger's Kitchen",
+    "url": "https://headbangerskitchen.com/keto-eton-mess/",
+    "serves": 4,
+    "kcal": 146,
+    "protein": 3,
+    "carbs": 3,
+    "carbType": "total",
+    "prep": 5,
+    "cook": 35,
+    "ing": [
+      {
+        "item": "Double cream",
+        "qty": 150,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Strawberries",
+        "qty": 100,
+        "unit": "g",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Egg whites",
+        "qty": 2,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Vanilla extract",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Cream of tartar",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Erythritol/monk-fruit",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Heat oven to 120C. Whisk egg whites with cream of tartar to soft peaks.",
+      "Add vanilla and powdered sweetener; whisk to firm peaks. Bake the meringue 30-35 minutes; cool.",
+      "Whip the cream with a little sweetener and vanilla.",
+      "Fold the strawberries and broken meringue through the cream and serve."
+    ],
+    "swaps": [
+      "Use raspberries or mixed berries.",
+      "Add a little cream cheese to stabilise the cream."
+    ]
+  },
+  {
+    "id": "de5",
+    "cat": "dessert",
+    "name": "Keto creme brulee with caramelised erythritol top",
+    "chef": "Katrin Nurnberger",
+    "source": "Sugar Free Londoner",
+    "url": "https://sugarfreelondoner.com/keto-creme-brulee/",
+    "serves": 5,
+    "kcal": 376,
+    "protein": 6.2,
+    "carbs": 7,
+    "carbType": "total",
+    "prep": 20,
+    "cook": 40,
+    "ing": [
+      {
+        "item": "Double cream",
+        "qty": 500,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Egg yolks",
+        "qty": 5,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Erythritol/monk-fruit",
+        "qty": 40,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Vanilla pod",
+        "qty": 1,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Golden erythritol",
+        "qty": 30,
+        "unit": "ml",
+        "aisle": "Pantry & Dry"
+      }
+    ],
+    "method": [
+      "Heat oven to 160C. Warm the cream with the split vanilla pod until just simmering; cool 15 minutes.",
+      "Beat the yolks and powdered sweetener until pale.",
+      "Whisk in the warm cream, discard the pod, and pour into 5 ramekins in a water bath.",
+      "Bake 40 minutes until just set with a slight wobble; chill 2 hours.",
+      "Sprinkle with golden erythritol and torch until it sets."
+    ],
+    "swaps": [
+      "Dairy-free: use coconut cream throughout.",
+      "Add a teaspoon of brandy for an adult version."
+    ]
+  },
+  {
+    "id": "de6",
+    "cat": "dessert",
+    "name": "Classic low-carb baked cheesecake with almond crust",
+    "chef": "Kristie Sullivan, PhD",
+    "source": "Diet Doctor",
+    "url": "https://www.dietdoctor.com/recipes/classic-low-carb-baked-cheesecake",
+    "serves": 12,
+    "kcal": 385,
+    "protein": 9,
+    "carbs": 6,
+    "carbType": "net",
+    "prep": 20,
+    "cook": 75,
+    "ing": [
+      {
+        "item": "Almond flour",
+        "qty": 170,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Erythritol/monk-fruit",
+        "qty": 140,
+        "unit": "g",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Butter",
+        "qty": 45,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Cream cheese",
+        "qty": 650,
+        "unit": "g",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Sour cream",
+        "qty": 380,
+        "unit": "ml",
+        "aisle": "Dairy & Chilled"
+      },
+      {
+        "item": "Vanilla extract",
+        "qty": null,
+        "unit": "",
+        "aisle": "Pantry & Dry"
+      },
+      {
+        "item": "Lemon",
+        "qty": null,
+        "unit": "",
+        "aisle": "Produce"
+      },
+      {
+        "item": "Eggs",
+        "qty": 3,
+        "unit": "",
+        "aisle": "Dairy & Chilled"
+      }
+    ],
+    "method": [
+      "Heat oven to 160C. Mix almond flour, some sweetener and melted butter; press into a lined tin and par-bake 6-8 minutes.",
+      "Beat the cream cheese until fluffy, beat in the sweetener, then the sour cream, vanilla and lemon.",
+      "Add the eggs one at a time, mixing gently.",
+      "Pour over the crust and bake 60-70 minutes until barely set.",
+      "Cool, then chill overnight; top with sweetened sour cream to serve."
+    ],
+    "swaps": [
+      "Nut-free: use sunflower seed flour for the base.",
+      "Skip the topping and serve with fresh berries."
+    ]
+  }
 ];
 
 const state={};
